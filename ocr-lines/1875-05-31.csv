@@ -441,7 +441,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010975,2,1249,504,541,53,"Joh., Buchb., Mpg. 91"
 3010975,2,1163,554,654,49,"— Karl, Schreiner, Pstg. 29"
 3010975,2,1164,604,662,54,"— Jt., Fabrikarb., gg. 209f"
-3010975,2,1162,654,657,53,"— =Bondeli, Cigarren- und"
+3010975,2,1162,654,657,53,"— -Bondeli, Cigarren- und"
 3010975,2,1239,708,583,53,"Tabakhdlg., Schauplg.195"
 3010975,2,1160,761,630,49,"— Jak., Schuhm., Brg. 21"
 3010975,2,1140,807,676,58,"Baumberger Nikl., Schuhm.,"
@@ -545,7 +545,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010976,2,887,1250,690,58,"Beer, J., Zahnarzt, Nng. 88b"
 3010976,2,887,1296,694,64,"Beetschen, Instrumtm., Spei-"
 3010976,2,992,1357,309,55,chergasse 10a
-3010976,2,974,1434,18,14,=
+3010976,2,974,1434,18,14,-
 3010976,2,914,1408,660,54,"— Däniker, S., Klavierhdlr."
 3010976,2,992,1460,422,53,äuß. Bollwerk 264
 3010976,2,912,1511,665,62,"— Joh., Schuster, Postg. 38"
@@ -1073,7 +1073,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010982,2,1002,936,537,62,"— Henr., Judeng. 129"
 3010982,2,1082,992,585,50,"- de Noulet, Karl Rudolf"
 3010982,2,1079,1039,523,58,"August, Bundesg. 236"
-3010982,2,1002,1093,656,54,"— = de Mestral, C. G. S.,"
+3010982,2,1002,1093,656,54,"— - de Mestral, C. G. S.,"
 3010982,2,1079,1142,346,57,Nydeckgasse 199
 3010982,2,974,1197,689,56,"Bönzli Frau, Kleiderreiniger.,"
 3010982,2,1079,1251,265,41,Marziele 22
@@ -1122,7 +1122,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010983,1,437,1260,555,64,"jenmacher, Lorraine 115"
 3010983,1,336,1318,682,54,"Bracher, J., Schneider, Zeug-"
 3010983,1,440,1367,279,57,hausgasse 9.
-3010983,1,432,1443,17,16,=
+3010983,1,432,1443,17,16,-
 3010983,1,362,1417,652,58,"— Nigst, Frau, Schneiderin,"
 3010983,1,443,1463,431,66,Gerberngraben 139
 3010983,1,362,1519,653,62,"— geb. Nott, Anna Maria,"
@@ -1161,7 +1161,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010983,2,1173,902,182,42,walters.
 3010983,2,1071,951,679,58,"Brandes, J.F., Kürſch., dram-"
 3010983,2,1171,1000,218,61,gaffe 213
-3010983,2,1097,1053,655,54,"— Frau, Reparatur von Pelz="
+3010983,2,1097,1053,655,54,"— Frau, Reparatur von Pelz-"
 3010983,2,1171,1101,580,61,"waaren, Mattenhof 316b,"
 3010983,2,1172,1155,581,57,"Ablage bei Frau Nohr,"
 3010983,2,1170,1201,455,67,Zwiebelngäßchen 40
@@ -1170,7 +1170,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010983,2,1073,1362,679,53,"Bratschi C. L., Gärtn., Marz.8"
 3010983,2,1175,1405,579,62,(Abl. Aarbg. 59 u. stram-
 3010983,2,1175,1464,233,54,gaffe 216)
-3010983,2,1097,1513,651,59,"— = Berger Friedr., Angest."
+3010983,2,1097,1513,651,59,"— - Berger Friedr., Angest."
 3010983,2,1176,1563,486,64,"u. Spez., Aarbg. 61"
 3010983,2,1095,1610,654,68,"— J. N., Negt., Theat. 233"
 3010983,2,1071,1665,680,61,"Braun, A., Kupferschmied, Kä-"
@@ -1179,12 +1179,12 @@ PageID,Column,X,Y,Width,Height,Text
 3010983,2,1177,1819,471,59,Christoffelgasse 186f
 3010983,2,1189,1874,557,55,"Affolter, J. ed., Negt.,"
 3010983,2,1172,1925,477,54,Waisenhausplat 244
-3010983,2,1163,1900,15,11,=
+3010983,2,1163,1900,15,11,-
 3010983,2,1098,1977,652,53,"— Anna Mar., Speziererin,"
 3010983,2,1175,2032,199,40,Matte 19
 3010983,2,1175,2083,239,50,"& Comp.,"
 3010983,2,1469,2077,280,49,Manufaktur-
-3010983,2,1174,2126,578,57,"waaren en gros, Korn="
+3010983,2,1174,2126,578,57,"waaren en gros, Korn-"
 3010983,2,1173,2178,288,62,hausp az 45
 3010983,2,1097,2229,647,60,"— Joh. Thom., Schreiner,"
 3010983,2,1177,2289,208,37,Matte 38
@@ -1251,7 +1251,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010984,2,999,980,662,57,"— F., Lohnbedienter, Pelikan"
 3010984,2,998,1029,661,61,"— geb. Bichsel, Frau, Corset-"
 3010984,2,1076,1081,531,61,"macherin, Spitalg. 166"
-3010984,2,998,1138,660,51,"— =Lutstorf, Jb., Handelsm."
+3010984,2,998,1138,660,51,"— -Lutstorf, Jb., Handelsm."
 3010984,2,1078,1187,332,57,Judeng. 130 a
 3010984,2,998,1243,656,52,"— Gilg., Wirth u. Spez.,"
 3010984,2,1080,1294,580,50,Gerechtg. 132 u. Nath-
@@ -1293,14 +1293,14 @@ PageID,Column,X,Y,Width,Height,Text
 3010985,1,416,854,484,46,Matte Schifflaube 48
 3010985,1,318,902,675,53,"Brunner-Fischer, A., Stadtr.,"
 3010985,1,417,957,309,38,Villette 167b
-3010985,1,401,1029,19,12,=
+3010985,1,401,1029,19,12,-
 3010985,1,339,1004,654,52,"— Muralt, Kunst- u. Tapeten-"
 3010985,1,413,1053,580,56,"handlung, Bärenplay 242"
 3010985,1,340,1107,653,53,"— Blau, D. N. 2., gewes."
 3010985,1,416,1158,555,54,"Handelsm., Kramg. 226"
 3010985,1,343,1210,623,51,"— - v. Wattenwyl, Ernst,"
 3010985,1,418,1263,383,51,Bundesgasse 227
-3010985,1,340,1316,656,50,"— = Abys, Hugo, Kaufmann,"
+3010985,1,340,1316,656,50,"— - Abys, Hugo, Kaufmann,"
 3010985,1,419,1365,576,44,Bärenplay 242 u. Brei-
 3010985,1,417,1418,298,36,tenrain 125 c
 3010985,1,341,1468,654,50,"— R., Fürſpr., Bundsg.236 c"
@@ -1353,7 +1353,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010985,2,1049,1620,684,52,"Büchi, F., Optiker, Sptla. 153"
 3010985,2,1151,1672,524,53,Magazin Spitalg. 127
 3010985,2,1048,1721,364,54,"Büchler Flohr,"
-3010985,2,1234,1744,15,16,=
+3010985,2,1234,1744,15,16,-
 3010985,2,1485,1723,242,53,"Badhalter,"
 3010985,2,1151,1770,480,59,171 n (Sommerleiſt).
 3010985,2,1070,1824,606,55,"— geb. Christen, Ngg. 98"
@@ -1363,7 +1363,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010985,2,1151,2033,551,51,"tist. Bür., Spitalg. 142"
 3010985,2,1072,2081,533,56,"— S., Essigfabrikant,"
 3010985,2,1151,2134,359,53,rechtigkeitsg. 71
-3010985,2,1649,2083,81,40,Ge=
+3010985,2,1649,2083,81,40,Ge-
 3010985,2,1072,2185,655,49,"— Gottfr., Lehrer, Brunn-"
 3010985,2,1152,2236,230,41,adern 12 c
 3010985,2,1049,2282,676,56,"Buchschacher, Angest. d. Ma-"
@@ -1421,7 +1421,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010986,2,1069,405,516,52,dorfer) Hotellaube 229
 3010986,2,964,456,690,53,"v. Büren-v. Tavel Wwe., Blu-"
 3010986,2,1068,512,256,36,menrain 82
-3010986,2,991,557,661,58,"— = v. Effinger, A. E., Sach-"
+3010986,2,991,557,661,58,"— - v. Effinger, A. E., Sach-"
 3010986,2,1066,609,556,57,"walter, Nydeckgasse 197."
 3010986,2,1070,661,518,53,Büreau Kirchgasse 260
 3010986,2,991,714,661,54,"— v. Sinner N. D., eidgen."
@@ -1518,9 +1518,9 @@ PageID,Column,X,Y,Width,Height,Text
 3010987,2,1164,791,567,59,"Jenner, Frau, Judg. 128"
 3010987,2,1150,842,488,47,u. Brunnad. 21 u. 22
 3010987,2,1072,894,658,58,"— Albr., Privat., Judg. 128"
-3010987,2,1073,949,657,51,"— Fr., Spengler, Gerechtig="
+3010987,2,1073,949,657,51,"— Fr., Spengler, Gerechtig-"
 3010987,2,1151,995,457,57,keitsgasse 135 u. 74
-3010987,2,1072,1050,656,46,"— =Marcuard Nud., Markt-"
+3010987,2,1072,1050,656,46,"— -Marcuard Nud., Markt-"
 3010987,2,1151,1100,185,53,gasse 72
 3010987,2,1072,1146,658,61,"— -Groß, Ldw., Gerechtg. 124"
 3010987,2,1073,1203,657,53,"— M. L., Privat., Hrng. 321"
@@ -1583,7 +1583,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010988,1,244,1891,662,56,"— Joh., Kaminfeg. Brg. 1c"
 3010988,1,245,1944,659,58,"— Joh., Schuhm., Matten-"
 3010988,1,319,1994,179,54,hof 314
-3010988,1,346,2225,15,14,=
+3010988,1,346,2225,15,14,-
 3010988,1,526,2106,66,52,C.
 3010988,1,220,2199,684,61,"Cadé Monteil, Cigarrenhdig.,"
 3010988,1,324,2253,462,55,Waisenhauspbak 27
@@ -1664,7 +1664,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010989,1,425,1474,343,56,Theaterpl. 229
 3010989,1,350,1524,654,62,"— Gottfr., Fürsp., Sptg. 169"
 3010989,1,349,1580,655,55,"— Ulr., Schneider, Marz. 22"
-3010989,1,349,1631,658,56,"— Joh. Chr., Bahnhofange="
+3010989,1,349,1631,658,56,"— Joh. Chr., Bahnhofange-"
 3010989,1,428,1678,376,60,"stellter, Matte 83"
 3010989,1,350,1735,655,53,"— Jak., Telegraphenarbeit.,"
 3010989,1,429,1787,355,54,Meggergasse 64
@@ -1701,12 +1701,12 @@ PageID,Column,X,Y,Width,Height,Text
 3010989,2,1058,1114,680,59,"Coendet, Frau, Ling., Herren-"
 3010989,2,1159,1165,201,59,gaffe 299
 3010989,2,1083,1218,656,59,"— geb. Mettler, des Eſſig-"
-3010989,2,1160,1267,578,56,"fabrikanten Wittwe, Keß-="
+3010989,2,1160,1267,578,56,"fabrikanten Wittwe, Keß--"
 3010989,2,1160,1317,276,63,lergasse 255
 3010989,2,1058,1366,680,66,"Collin, Joh. Steph., Schrift-"
 3010989,2,1158,1415,580,66,seger u. Ellenwaarenhdir.
 3010989,2,1161,1465,496,69,Kramgasse 187 u. 161
-3010989,2,1082,1521,660,62,"— gb. Soltermann, Bäurisch="
+3010989,2,1082,1521,660,62,"— gb. Soltermann, Bäurisch-"
 3010989,2,1159,1567,577,68,"schneid., Krmg. 187 u. 161"
 3010989,2,1061,1625,683,62,"Combe Ed., gem. Zuckerbäcker.,"
 3010989,2,1161,1679,263,62,Marktg. 37
@@ -1797,8 +1797,8 @@ PageID,Column,X,Y,Width,Height,Text
 3010990,2,971,1892,686,61,"Daugé, U., Coiffeur, Spital-"
 3010990,2,1075,1947,577,51,"gasse 158 u. b. Tonhalle,"
 3010990,2,1075,2003,346,47,Schauplazgasse
-3010990,2,1070,1865,24,16,=
-3010990,2,972,2050,689,53,"Daut, Joh. Heinr., Schrift="
+3010990,2,1070,1865,24,16,-
+3010990,2,972,2050,689,53,"Daut, Joh. Heinr., Schrift-"
 3010990,2,1073,2097,547,62,"sezer, äuß. Boll. 263 a"
 3010990,2,970,2153,690,54,"Dauwälder-Junker J., Weiß-"
 3010990,2,1074,2208,581,51,"näherin u. Corsetmacher,"
@@ -1838,7 +1838,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010991,1,426,1670,319,61,stoffelg. 186 f.
 3010991,1,319,1725,682,57,"Deppen, Wwe, Kostgeb., Zwie-"
 3010991,1,421,1771,334,61,beingäßlein 40
-3010991,1,511,1903,16,11,=
+3010991,1,511,1903,16,11,-
 3010991,1,318,1825,680,57,"Depping J., Silberarb. Mtt.48"
 3010991,1,319,1883,682,48,"Desler Martin, S., Näh-"
 3010991,1,425,1931,573,54,maſchinenlager (Grover u.
@@ -1894,7 +1894,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010991,2,1082,2240,658,50,"— G., Buchdrucker, Arbg. 26"
 3010991,2,1057,2287,681,56,"v. Diesbach), Fräul. Emma,"
 3010991,2,1162,2336,347,58,Kramgasse 143.
-3010991,2,1080,2389,657,55,"— =v.Hallwyl, Privat., Kram-"
+3010991,2,1080,2389,657,55,"— -v.Hallwyl, Privat., Kram-"
 3010991,2,1161,2438,201,58,gaſſe 214
 3010992,1,190,294,688,54,"v. Diesbach v. Tavel, N. C."
 3010992,1,294,343,585,61,"F., Priv., Marktg. 38 u."
@@ -2054,7 +2054,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010993,2,1192,1592,487,53,u. Falkenplägli 218 d
 3010993,2,1095,1644,663,51,"Eggen, Fr., Schreiner u. Mö-"
 3010993,2,1193,1695,502,49,"belhändl., Aarbgg. 15"
-3010993,2,1181,1763,21,15,=
+3010993,2,1181,1763,21,15,-
 3010993,2,1116,1742,644,51,"— Kunz, Frau Cathar., Da-"
 3010993,2,1192,1796,568,48,"menschneid., Gerechtg. 80"
 3010993,2,1194,1845,181,37,und 100
@@ -2190,7 +2190,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010995,1,384,1821,679,54,"v. Erlach, Karl Viktor, Spital-"
 3010995,1,484,1870,204,58,gasse 155
 3010995,1,414,1940,29,26,— 
-3010995,1,484,1945,20,14,=
+3010995,1,484,1945,20,14,-
 3010995,1,516,1923,549,53,"Bürfi, C. A., Juden-"
 3010995,1,487,1971,211,59,gasse 128
 3010995,1,411,2028,652,49,"— von Wattenwyl, Wittwe,"
@@ -2201,7 +2201,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010995,1,481,2276,584,58,v. 8-9 Uhr Zwiebelng. 39
 3010995,1,478,2328,586,61,"zu treffen, woselbst ""Ab-"
 3010995,1,484,2389,128,49,lage).
-3010995,1,471,2435,585,58,"= Steiger (vom Schwand),"
+3010995,1,471,2435,585,58,"- Steiger (vom Schwand),"
 3010995,1,481,2484,342,54,Junkerng. 172.
 3010995,2,1124,341,682,49,"Erni, geb. Stäubli, Lumpens."
 3010995,2,1229,390,251,40,Stalden 18
@@ -2289,7 +2289,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010996,1,293,2395,254,61,tomieg. 14
 3010996,1,217,2448,653,58,"— Kasp. Ferd., Sattler im"
 3010996,1,294,2506,556,51,"Zuchthaus, Meggerg. 86"
-3010996,2,932,338,686,51,"Favre, geb. Eichenberger, Pho="
+3010996,2,932,338,686,51,"Favre, geb. Eichenberger, Pho-"
 3010996,2,1034,383,494,59,"tograph, Postgasse 37"
 3010996,2,931,437,687,56,"Favrot, Alex., Kantonsschul-"
 3010996,2,1035,488,583,56,"lehrer, Falkenplägli 217 c"
@@ -2311,7 +2311,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010996,2,926,1321,690,51,"Feiß, J., eidg. Oberst, eidg."
 3010996,2,1033,1367,585,58,"Chef der Infanterie, Zäh-"
 3010996,2,1027,1417,364,57,ringerstraße 349
-3010996,2,920,1474,695,49,"Felber, J. J., Wirth, Juden="
+3010996,2,920,1474,695,49,"Felber, J. J., Wirth, Juden-"
 3010996,2,1032,1521,252,57,gasse 113 b
 3010996,2,919,1575,689,54,"Feldmann, Nud., Nealschulleh."
 3010996,2,1026,1628,464,42,Untere Brücke 226 a
@@ -2322,10 +2322,10 @@ PageID,Column,X,Y,Width,Height,Text
 3010996,2,1027,1882,584,58,"bauingenieur, Sptlg. 124"
 3010996,2,952,1932,650,60,"— Wild, E. 2., V. D. M.,"
 3010996,2,1030,1982,327,63,Junkerng. 179
-3010996,2,1028,1958,16,14,=
+3010996,2,1028,1958,16,14,-
 3010996,2,952,2041,657,54,"— -Vaucher, Emil, von Hof-"
 3010996,2,1027,2091,454,57,"wyl, Junkerng. 185"
-3010996,2,952,2143,660,55,"— =Ziegler, Priv., Junkern-"
+3010996,2,952,2143,660,55,"— -Ziegler, Priv., Junkern-"
 3010996,2,1028,2193,214,56,gasse 179
 3010996,2,927,2248,685,53,"Feller, F., Badwirth u. Hvlz-"
 3010996,2,1028,2294,427,51,"Händler, Matte 73"
@@ -2401,7 +2401,7 @@ PageID,Column,X,Y,Width,Height,Text
 3010997,2,1157,1296,647,50,"— Carl E. A., Hotell. 232"
 3010997,2,1157,1347,653,59,"— Frl. Louise, Junkerng. 184"
 3010997,2,1233,1397,388,55,u. Schoßhalde 66
-3010997,2,1157,1446,649,56,"— =Bondeli L. C. A., Banq.,"
+3010997,2,1157,1446,649,56,"— -Bondeli L. C. A., Banq.,"
 3010997,2,1234,1502,575,51,"Ablage bei Hrn. Klözli,"
 3010997,2,1238,1552,570,56,Gerechtigkg. 95 u. Schoß-
 3010997,2,1233,1605,580,52,haldendr. 93 (Schönberg)
@@ -2663,7 +2663,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011000,2,1047,1275,259,60,(Schönegg)
 3011000,2,1050,1328,577,58,"Ed. u. F., Eisenhandlg.,"
 3011000,2,1048,1387,394,46,Marktgasse 58/59
-3011000,2,1084,1454,18,15,=
+3011000,2,1084,1454,18,15,-
 3011000,2,943,1432,680,57,"Fügle Büttikofer, Färber,"
 3011000,2,1045,1481,266,55,Kramg. 175
 3011000,2,944,1540,679,52,"Füglestaler, Josepb Leonhard,"
@@ -2681,7 +2681,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011000,2,1040,2153,180,57,gasse 32
 3011000,2,966,2205,656,60,"— Peter, Maler u. Lakirer,"
 3011000,2,1042,2264,210,39,Matte 36
-3011000,2,938,2312,685,54,"Füri J. J., Kassier der Straf="
+3011000,2,938,2312,685,54,"Füri J. J., Kassier der Straf-"
 3011000,2,1044,2361,456,56,"anstalt, Lorraine 34"
 3011000,2,967,2413,613,59,"— K., Schrifts., Längg. 275"
 3011000,2,965,2470,656,52,"— Karl Friedr., Angest. der"
@@ -2724,7 +2724,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011001,1,495,2102,245,53,Marz. 241
 3011001,1,419,2156,649,50,"— Rud., Anest. d. Spar-"
 3011001,1,493,2209,578,49,und Leihkasse Krmg.. 159
-3011001,1,418,2255,651,52,"— Karl, Faß- u. Weinbrand="
+3011001,1,418,2255,651,52,"— Karl, Faß- u. Weinbrand-"
 3011001,1,494,2311,522,47,"fabrikant, Marziele 24i"
 3011001,1,395,2354,669,58,"Gascard, F., Com. d. internat."
 3011001,1,494,2412,576,51,"Telegr. Bür., Lngg. 208e"
@@ -2768,13 +2768,13 @@ PageID,Column,X,Y,Width,Height,Text
 3011001,2,1123,2054,677,52,"Gauchat, Lehrer, Gerechtg. 65"
 3011001,2,1122,2101,674,60,"Gaudard Schmitter, Wittwe,"
 3011001,2,1225,2153,348,54,Falkenpl 217d
-3011001,2,1325,2126,20,15,=
+3011001,2,1325,2126,20,15,-
 3011001,2,1145,2206,653,54,"— Fr., Instruktor, Reßlg.284"
 3011001,2,1147,2258,652,53,"— F. F., Amtsnotar, Herren-"
 3011001,2,1223,2310,573,53,gasse 321 u. Kirchplatz 260
 3011001,2,1146,2351,651,66,"— R., Bäcker, gw. Quartier-"
 3011001,2,1223,2411,577,52,"aufseher, Gerechtigkg. 116"
-3011001,2,1147,2463,657,50,"— Emil, Weinneg., Gerech="
+3011001,2,1147,2463,657,50,"— Emil, Weinneg., Gerech-"
 3011001,2,1221,2510,308,56,tigkeitsg. 116
 3011002,1,226,328,676,59,"Gautschi Friedr. Sam., Wirth"
 3011002,1,317,376,587,67,"3. Zimmerleuten, Mktg. 60"
@@ -2784,7 +2784,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011002,1,225,590,671,57,"Geering, E. Ludw, V. D. M.,"
 3011002,1,324,640,578,56,Holligendr. 322 (Brunn-
 3011002,1,323,699,124,46,matt)
-3011002,1,223,737,677,66,"Gehrig, Fisch, Wild- u. Ge="
+3011002,1,223,737,677,66,"Gehrig, Fisch, Wild- u. Ge-"
 3011002,1,322,793,581,63,"flügelhdl., Spitalg. 143"
 3011002,1,225,845,650,62,"Gehrke, Vergolder, Ng. 115"
 3011002,1,223,904,678,50,"Geiger, Ulrich, Telegraphist,"
@@ -2810,7 +2810,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011002,1,321,1935,439,53,Gerberngraben 139
 3011002,1,220,1988,680,54,"Gelhaar geb. Dübi, Liniererin,"
 3011002,1,323,2035,275,59,Gerechtg. 98
-3011002,1,243,2087,657,58,"— Igfr., Lehrerin:. Priv.="
+3011002,1,243,2087,657,58,"— Igfr., Lehrerin:. Priv.-"
 3011002,1,321,2144,579,50,Maddensch. im Gerbergr.
 3011002,1,323,2191,285,57,Gerechtg. 98
 3011002,1,244,2245,659,54,"— Nicod, Ph., Negottant,"
@@ -2824,7 +2824,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011002,2,981,424,658,66,"— Osterrieth, A. 2., Vater,"
 3011002,2,1054,471,584,71,"Marzielethor 2, (Bondeli-"
 3011002,2,1057,532,141,56,haus).
-3011002,2,1057,608,20,13,=
+3011002,2,1057,608,20,13,-
 3011002,2,1092,583,525,55,"Tripet, A. u. E., Siroh"
 3011002,2,1057,633,583,60,"hutfabrikanten, Insg. 134"
 3011002,2,982,684,573,62,"— -Schmid, Neueng. 119"
@@ -2924,7 +2924,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011003,2,1135,924,648,51,"— Ludw., Kanzl., Grchtg. 115"
 3011003,2,1134,969,651,59,"— Maria Joseph., Lehrerin,"
 3011003,2,1214,1021,353,56,Nydeckgasse 198
-3011003,2,1112,1075,673,52,"Geßler, Soph. Doroth., Lin="
+3011003,2,1112,1075,673,52,"Geßler, Soph. Doroth., Lin-"
 3011003,2,1212,1121,463,61,"gere, Speicherg. 6 n"
 3011003,2,1111,1178,675,51,"Ger, Joh. Friedr., Glaser,"
 3011003,2,1215,1232,287,37,Stalden 208
@@ -2949,7 +2949,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011003,2,1134,2146,653,50,"— Friedr., Buchdr., Mhg. 73"
 3011003,2,1134,2196,649,48,"— J., Schuhmachermeister,"
 3011003,2,1214,2247,211,38,Matte 59
-3011003,2,1133,2289,654,56,"— Joh. Ludw., Schneider="
+3011003,2,1133,2289,654,56,"— Joh. Ludw., Schneider-"
 3011003,2,1213,2348,509,49,"meister, Lindenhof 156"
 3011003,2,1134,2394,652,60,"— Ulr., Schlosser, Aarber-"
 3011003,2,1212,2453,245,45,gergasse 31
@@ -2999,7 +2999,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011004,1,226,2511,654,50,"— Marie, Lehr. d. Kinder-"
 3011004,1,298,2562,483,55,"gartens, Lorraine 40"
 3011004,2,937,340,684,55,"Glinz, C. B., Photograph,"
-3011004,2,1026,463,18,16,=
+3011004,2,1026,463,18,16,-
 3011004,2,1536,493,83,51,und
 3011004,2,1042,392,448,52,Schauplazgasse 219
 3011004,2,965,442,655,55,"— -Wyß, Frau, Vorsteherind."
@@ -3082,7 +3082,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011005,1,473,2033,318,50,bachschulhaus.
 3011005,1,391,2081,653,56,"— Joh. Ferd., Schneider,"
 3011005,1,470,2132,572,55,Kramg. 145 b. Hrn. Bloch.
-3011005,1,392,2183,654,57,"— geb. Eyer, Maria, Spe="
+3011005,1,392,2183,654,57,"— geb. Eyer, Maria, Spe-"
 3011005,1,467,2235,509,57,"ziererin, Meggerg. 85"
 3011005,1,392,2285,653,55,"— Friedr, Hutarbeit., Mt.55"
 3011005,1,393,2336,654,53,"— With., Schreiner, Spei-"
@@ -3102,7 +3102,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011005,2,1124,808,652,53,"— geb. v. Pourtalès, Frau,"
 3011005,2,1199,855,323,60,Junkerng. 171
 3011005,2,1190,908,582,53,"-Marcuard, C. Wilhelm,"
-3011005,2,1198,960,573,45,Deleairter des Verwal=
+3011005,2,1198,960,573,45,Deleairter des Verwal-
 3011005,2,1199,1008,576,57,tungsrathes d. Spinnerei
 3011005,2,1201,1062,573,54,"Felsenau, Enge (Belmont)"
 3011005,2,1124,1112,649,55,"— geb. v. Graffenried, Jun-"
@@ -3111,11 +3111,11 @@ PageID,Column,X,Y,Width,Height,Text
 3011005,2,1200,1264,329,60,Junkerng. 181
 3011005,2,1125,1315,651,55,"— Luc. Amalie Julie, Gerech-"
 3011005,2,1199,1366,282,56,tigkeitsg. 85
-3011005,2,1124,1416,652,57,"— Friedr., Gutsbesizer, Ge="
+3011005,2,1124,1416,652,57,"— Friedr., Gutsbesizer, Ge-"
 3011005,2,1199,1469,425,55,rechtigkeitsgasse 85
 3011005,2,1124,1520,570,56,"— Elise, Kramgasse 160"
 3011005,2,1124,1571,600,54,— Sophie Junkerng. 181
-3011005,2,1123,1621,601,58,"— =Morell, Gurteng. 231"
+3011005,2,1123,1621,601,58,"— -Morell, Gurteng. 231"
 3011005,2,1125,1669,651,55,"— Carol., Lehrer in d. Blin-"
 3011005,2,1201,1727,216,47,denanstalt
 3011005,2,1124,1776,651,51,"— Karl Ludw. A., Grchtg. 85"
@@ -3244,7 +3244,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011007,1,482,1280,312,49,Marktgasse 39
 3011007,1,404,1332,651,50,"— N., Sigrist am Münster,"
 3011007,1,485,1376,507,58,Gerechtigkeitsgasse 113
-3011007,1,479,1452,18,13,=
+3011007,1,479,1452,18,13,-
 3011007,1,404,1431,651,55,"— Brandenberger J. F.,"
 3011007,1,479,1486,576,49,"gew. Zeughausverwalter,"
 3011007,1,482,1534,324,50,Junkerng. 176
@@ -3252,7 +3252,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011007,1,483,1633,388,58,Junkerngasse 176
 3011007,1,405,1685,651,54,"— Igfr., Marie, Junkern-"
 3011007,1,481,1733,212,58,gasse 153
-3011007,1,405,1790,646,50,"— = v. Lerber, Ww., Villette,"
+3011007,1,405,1790,646,50,"— - v. Lerber, Ww., Villette,"
 3011007,1,480,1839,571,53,"Ablage b. Negt. Bucher,"
 3011007,1,479,1887,300,54,Spitalg. 155
 3011007,1,404,1942,651,51,"— Gypser u. Maler, Jun-"
@@ -3460,13 +3460,13 @@ PageID,Column,X,Y,Width,Height,Text
 3011009,2,1233,923,493,51,präsentant Hr. Grüßy
 3011009,2,1133,975,672,56,"Habegger J., gew. Wegknecht,"
 3011009,2,1231,1022,318,55,Holligen 108a
-3011009,2,1470,1095,19,15,=
+3011009,2,1470,1095,19,15,-
 3011009,2,1154,1070,651,60,"— N., Butter u. Milchhdl.,"
 3011009,2,1231,1129,296,39,Lorraine 160
 3011009,2,1154,1174,611,60,"— Frau, Mezg., Neubrücke"
 3011009,2,1155,1227,650,54,"— A. M., Kostgeberin, Her-"
 3011009,2,1230,1276,281,57,rengasse 306
-3011009,2,1230,1399,19,16,=
+3011009,2,1230,1399,19,16,-
 3011009,2,1154,1330,649,51,"— Elise, Näherin, Aarbg. 23"
 3011009,2,1260,1384,541,50,"Flückiger, Negt. (Krebs"
 3011009,2,1230,1435,575,49,"& Habegger), Långg. 207 a"
@@ -3534,7 +3534,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011010,1,204,2374,679,55,"— Joh. K., Lithograph, Lor-"
 3011010,1,282,2432,221,38,raine 145
 3011010,1,205,2480,672,57,"— Chriſt. Sigm. Bernhard,"
-3011010,1,284,2532,596,59,"Spenglermeister, Gerech="
+3011010,1,284,2532,596,59,"Spenglermeister, Gerech-"
 3011010,1,280,2586,519,55,tigkg. 71 u. Lorr. 154
 3011010,2,921,312,712,60,"Hager, Jb., Kassier i. Zeug-"
 3011010,2,1038,365,434,55,"haus, Gerechtg. 71"
@@ -3577,7 +3577,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011010,2,1038,2271,263,57,gasse 209 h
 3011010,2,934,2328,700,55,"Haller, geb. Sprüngli, Wwe.,"
 3011010,2,1034,2374,374,62,Langgasse 215 a
-3011010,2,959,2432,674,55,"— =Goldschach, N. F., Buch-"
+3011010,2,959,2432,674,55,"— -Goldschach, N. F., Buch-"
 3011010,2,1036,2483,449,56,"drucker, Marktg. 39"
 3011010,2,957,2538,678,54,"— Alder, Paul, Stadtrath,"
 3011010,2,1038,2589,331,57,Marktgasse 39
@@ -3793,7 +3793,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011013,1,346,2095,538,65,"Heggi, Bäck, Matte 26"
 3011013,1,348,2152,696,59,"Heim R. A., Tapezierer, Ge-"
 3011013,1,450,2203,551,58,rechtigkeitsg. 107 u. 94
-3011013,1,368,2261,675,52,"— Frau, Hebamme, Gerechtig="
+3011013,1,368,2261,675,52,"— Frau, Hebamme, Gerechtig-"
 3011013,1,446,2307,315,61,keitsgasse 107
 3011013,1,368,2365,669,53,"— Schwestern, Schneiderin.,"
 3011013,1,448,2412,285,62,Kramg. 223
@@ -3876,7 +3876,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011014,1,313,1844,399,61,Junkerngasse 188
 3011014,1,229,1902,670,54,"— Nikl., Gypfer- u. Malerg.,"
 3011014,1,310,1951,327,61,Zwiebelng. 57
-3011014,1,311,2029,23,15,=
+3011014,1,311,2029,23,15,-
 3011014,1,341,2008,565,52,"Kägi, Friedr., Kanzlist"
 3011014,1,308,2063,594,55,"d. eidg. Militärdepartem.,"
 3011014,1,310,2111,326,55,Marziele 23b
@@ -4151,7 +4151,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011017,1,439,2164,594,56,macher im Zeugh. Brg. 30
 3011017,1,361,2212,668,59,"— Caselli, G., Luchnegot.,"
 3011017,1,444,2257,404,67,Hirschengr. 171 h
-3011017,1,440,2236,20,15,=
+3011017,1,440,2236,20,15,-
 3011017,1,450,2319,579,55,"Friedr., Fürspr. u. Not.,"
 3011017,1,443,2373,586,55,Schauplagg. 233 u. Hir-
 3011017,1,436,2421,398,57,schengraben 171 i
@@ -4265,7 +4265,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011018,2,1084,1080,156,42,den 10
 3011018,2,1002,1131,662,53,"— Bendicht, Zimmermann,"
 3011018,2,1080,1173,305,68,Längg. 261 c
-3011018,2,980,1229,686,57,"Hopf geb. Steiger, Gerechtig="
+3011018,2,980,1229,686,57,"Hopf geb. Steiger, Gerechtig-"
 3011018,2,1083,1281,225,57,fettag. 80
 3011018,2,1000,1335,668,53,"— J. G., Dr., Junkerng. 170"
 3011018,2,976,1387,685,55,"Höppli, Johann, Schneider,"
@@ -4400,7 +4400,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011020,1,223,1086,203,49,— Adele
 3011020,1,303,1135,249,57,Brunng. 3
 3011020,1,542,1087,337,55,"Telegraphistin,"
-3011020,1,223,1192,653,52,"— =Gerster, E., Kaufmann,"
+3011020,1,223,1192,653,52,"— -Gerster, E., Kaufmann,"
 3011020,1,301,1246,581,46,"(im Hause Haaf), Frick 66 a"
 3011020,1,199,1298,678,48,"Hugendubel Chr. H., gew. Dir."
 3011020,1,305,1349,576,50,"d. Realschule, Falkpl. 217b"
@@ -4418,7 +4418,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011020,1,304,1964,314,53,Altenberg 164
 3011020,1,224,2014,655,60,"— Nikl., Schlachthausaufseh."
 3011020,1,303,2063,282,59,Neueng. 117
-3011020,1,864,2144,16,12,=
+3011020,1,864,2144,16,12,-
 3011020,1,224,2119,656,57,"— J. R., Commis, Metz-"
 3011020,1,302,2173,280,55,gergasse 100
 3011020,1,224,2220,655,62,"— Sam., Schmied i. Zeug-"
@@ -4467,7 +4467,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011020,2,1034,2172,580,52,"eidg. Milit. Dep., Alten-"
 3011020,2,1034,2215,203,65,berg 183
 3011020,2,929,2270,683,59,"Hürſt, Fr., Abwart d. Büreau"
-3011020,2,1033,2321,581,59,"der B. L. B., Bären="
+3011020,2,1033,2321,581,59,"der B. L. B., Bären-"
 3011020,2,1033,2374,204,57,plak 242
 3011020,2,927,2430,684,53,"Hürzeler Joh., Schreinermſt.,"
 3011020,2,1034,2481,274,55,Brunng. 30
@@ -4683,9 +4683,9 @@ PageID,Column,X,Y,Width,Height,Text
 3011023,1,382,1755,633,58,"— Hermann, Spitalg. 137"
 3011023,1,359,1810,681,53,"Jenzer F. J., Schuhmacher,"
 3011023,1,461,1853,270,63,Längg. 281
-3011023,1,383,1908,657,60,"— =Steiger, G. F. R., Unter-"
+3011023,1,383,1908,657,60,"— -Steiger, G. F. R., Unter-"
 3011023,1,459,1966,424,49,"weibel, Aarbg. 43"
-3011023,1,458,2036,23,14,=
+3011023,1,458,2036,23,14,-
 3011023,1,386,2008,653,58,"— Schmied, S. E. N.,"
 3011023,1,462,2066,540,53,"Stadtrath, Kramg. 144"
 3011023,1,386,2118,655,53,"— Emil, Kantonsschullehrer,"
@@ -4723,7 +4723,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011023,2,1121,1386,661,66,"— C., Gypser, Herreng. 306"
 3011023,2,1120,1441,614,55,"— J., Schreiner, Stald. 10"
 3011023,2,1120,1493,606,60,"— F. H., Negt., Hotell. 233"
-3011023,2,1121,1546,653,54,"— Kathar., Krämerin, Ge="
+3011023,2,1121,1546,653,54,"— Kathar., Krämerin, Ge-"
 3011023,2,1199,1599,312,53,rechtigkg. 134
 3011023,2,1097,1651,679,53,"Immer A. H., Prof., Mrktg.58"
 3011023,2,1120,1701,657,58,"— geb. Henzi, des Pfarrers"
@@ -4735,7 +4735,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011023,2,1095,2009,680,60,"Imsand, Franz Joseph Alois,"
 3011023,2,1197,2064,477,55,"Trompeter-Instrukt.,"
 3011023,2,1195,2111,168,57,ferne 1
-3011023,2,1697,2064,86,41,Ka=
+3011023,2,1697,2064,86,41,Ka-
 3011023,2,1095,2167,681,55,"Indermühle, Strohhutfabr.,"
 3011023,2,1198,2216,353,61,Judengasse 124
 3011023,2,1120,2269,655,58,"— Sus., Privat., Orchtg. 131"
@@ -4744,7 +4744,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011023,2,1095,2423,681,59,"Ingold Stauffiger, Bäurisch-"
 3011023,2,1195,2475,517,60,"schneiderin, Aarbg. 38"
 3011023,2,1120,2523,656,62,"— geb. Baumann, Lgg. 252d"
-3011023,2,1266,2449,16,12,=
+3011023,2,1266,2449,16,12,-
 3011024,1,171,326,255,62,Ingold G.
 3011024,1,276,374,582,65,"Längg. 203a, Ablage bei"
 3011024,1,274,433,585,54,"Frau Bomonti, Brunng."
@@ -4755,7 +4755,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011024,1,273,637,201,58,halde 75
 3011024,1,199,685,659,69,"— Jos., Nevis. der Steuer-"
 3011024,1,274,742,531,64,"verwaltung, Aarbg. 38"
-3011024,1,199,794,660,61,"— Joh., Müller u. Mehl="
+3011024,1,199,794,660,61,"— Joh., Müller u. Mehl-"
 3011024,1,277,846,530,63,"händler, Zeughg. 15 c"
 3011024,1,198,902,663,58,"— Johann Jak., Commis,"
 3011024,1,275,952,306,64,Aarbergg. 51
@@ -4821,7 +4821,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011024,2,925,1625,688,58,"Isch, Ad., Steinhauer, Läng-"
 3011024,2,1024,1678,218,60,gaffe 280
 3011024,2,923,1724,682,69,"Jscher N., Architekt, Mktg. 69"
-3011024,2,941,1778,670,66,"— Friedr., Spezier., Ge="
+3011024,2,941,1778,670,66,"— Friedr., Spezier., Ge-"
 3011024,2,1024,1831,587,65,rechtigkeitsg. 85 u. Post-
 3011024,2,1025,1888,186,59,gasse 58
 3011024,2,1027,1938,584,60,"Sam., Ellenwaarenhdlg.,"
@@ -4870,7 +4870,7 @@ PageID,Column,X,Y,Width,Height,Text
 3011025,1,469,1747,347,57,fichgäßlein 19 c
 3011025,1,370,1804,684,52,"Jucker-König J., Lohnkutscher,"
 3011025,1,474,1848,527,65,Zeughausg. 15 u. 16 d
-3011025,1,391,1906,662,52,"— = Huber, Standesweibel,"
+3011025,1,391,1906,662,52,"— - Huber, Standesweibel,"
 3011025,1,468,1955,294,59,Aarbergg. 37
 3011025,1,391,2008,665,57,"— B., Holzmeſſer, Matte 56"
 3011025,1,394,2062,657,53,"— M. Marg., Haushälterin,"
@@ -4985,14 +4985,14 @@ PageID,Column,X,Y,Width,Height,Text
 3011026,2,910,1090,668,58,"— Johann, Angestellter der"
 3011026,2,993,1142,586,61,schweiz. Mobiltaraſſeku-
 3011026,2,988,1195,363,60,"ranz, Postg. 29"
-3011026,2,1307,1272,16,16,=
+3011026,2,1307,1272,16,16,-
 3011026,2,912,1249,664,57,"— Fr., Polizei - Substitut,"
 3011026,2,993,1304,391,50,Mattenhof 105 d
 3011026,2,886,1351,691,63,"Kauz, Christian, Lithograph,"
 3011026,2,989,1410,585,49,Marktg. 36 u. Storchen-
 3011026,2,989,1458,278,56,gäßchen 160
-3011026,2,1072,1534,20,15,=
-3011026,2,886,1505,692,64,"Keberle Huttenlocher, Pflä="
+3011026,2,1072,1534,20,15,-
+3011026,2,886,1505,692,64,"Keberle Huttenlocher, Pflä-"
 3011026,2,989,1563,589,55,"stermeister, Gerechtgk. 143"
 3011026,2,883,1618,694,52,"Kehrer Jb., Schrn., Neug. 120"
 3011026,2,912,1669,662,59,"— J. J., Glas-, Steingut- u."
@@ -5061,7 +5061,7 @@ gaffe"
 3011027,1,429,2509,691,57,"Kiburz N., Schuhm., Lorr. 58 c"
 3011027,2,1174,289,688,52,"Kiburger, Johann, Gärtner,"
 3011027,2,1285,339,335,50,Schoßhalde 58
-3011027,2,1777,444,86,42,Ge=
+3011027,2,1777,444,86,42,Ge-
 3011027,2,1176,389,683,59,"Kielinger K., Ww., Schwik- u."
 3011027,2,1284,437,423,61,"Kräuterdampfbad,"
 3011027,2,1281,495,365,52,rechtigkeitsg. 96
@@ -5139,7 +5139,7 @@ gaffe"
 3011028,1,195,1909,664,48,"— F., Sekretär d. Material-"
 3011028,1,275,1962,584,49,verwaltg. d. Jura-Vern-
 3011028,1,275,2009,512,54,"Bahn, Mattenhof 315"
-3011028,1,194,2061,668,56,"— =Läderach, J. J., Schreib-"
+3011028,1,194,2061,668,56,"— -Läderach, J. J., Schreib-"
 3011028,1,276,2120,585,41,materialien und Buch-
 3011028,1,276,2170,584,53,"handlung, Gerechtigkg. 99"
 3011028,1,195,2223,667,53,"— Abr., Gasaufs., Mues-"
@@ -5180,7 +5180,7 @@ gaffe"
 3011028,2,1016,1537,448,53,"bäcker, Gerechtg. 95"
 3011028,2,937,1508,34,8,-
 3011028,2,908,1586,700,55,"Kloßner, C. A., Abwart"
-3011028,2,1016,1635,594,63,"der Volksbank, Zeug="
+3011028,2,1016,1635,594,63,"der Volksbank, Zeug-"
 3011028,2,1015,1692,345,57,hausgasse 19 b
 3011028,2,912,1749,691,48,"Knaus, Prof. Dr., Rabbth.202"
 3011028,2,911,1795,695,57,"Knecht-Wyß, Wwe., Strohhut-"
@@ -5312,7 +5312,7 @@ gaffe"
 3011030,1,312,1325,331,54,Kramgaffe 209
 3011030,1,230,1381,666,53,"— Bay, E. N., Apotheker,"
 3011030,1,314,1427,265,56,Postg. 43 a
-3011030,1,299,1507,19,13,=
+3011030,1,299,1507,19,13,-
 3011030,1,231,1483,665,54,"— Christener, J. N., Schwa-"
 3011030,1,311,1531,312,62,nengaß 185 d
 3011030,1,233,1585,662,60,"— Joſeph, Hutmacher, Läng-"
@@ -5431,7 +5431,7 @@ gaffe"
 3011031,2,1116,501,663,55,"— Abrah.. Gärtner, Mar"
 3011031,2,1189,555,535,55,zieledr. 93 (Monbijou)
 3011031,2,1116,602,663,60,"— Joh., Flößmeist., Matte 53"
-3011031,2,1115,659,663,51,"— =Friedli C., Kramg. 212"
+3011031,2,1115,659,663,51,"— -Friedli C., Kramg. 212"
 3011031,2,1117,710,660,53,"— Friedr. Eugen Ŏskar,"
 3011031,2,1192,759,516,52,Handelsm.. Lorr. 205
 3011031,2,1116,814,658,54,"— Johann, Gärtner, Läng-"
@@ -5456,7 +5456,7 @@ gaffe"
 3011031,2,1093,1797,682,47,"Kriemler, Ulr., Lehrer der"
 3011031,2,1197,1842,305,58,"Lerberschule,"
 3011031,2,1191,1897,257,52,graben 138
-3011031,2,1574,1849,201,44,Gerbern=
+3011031,2,1574,1849,201,44,Gerbern-
 3011031,2,1091,1952,685,50,"Krompholz J. G. H., Muſika-"
 3011031,2,1191,2003,504,52,"lienhdl., Spitalg. 137"
 3011031,2,1091,2054,682,54,"Kropf, Frau, Krankenwärterin,"
@@ -5538,7 +5538,7 @@ gaffe"
 3011032,2,1063,1391,563,53,u. Christoffelgasse 235 b
 3011032,2,958,1440,691,59,"Kuhrt, J. G., Mechaniker,"
 3011032,2,1058,1489,352,62,Langgasse 185i
-3011032,2,955,1547,699,54,"Kühni Nikl., Leinweber, Affol="
+3011032,2,955,1547,699,54,"Kühni Nikl., Leinweber, Affol-"
 3011032,2,1060,1603,455,50,terhaus Längg. 215
 3011032,2,955,1655,697,51,"Kull, J. J., Angestellter der"
 3011032,2,1061,1703,594,56,"Hypothek. Kaffe, Stld.224"
@@ -5670,7 +5670,7 @@ gaffe"
 3011034,1,309,1338,355,56,(Staatskanzlei)
 3011034,1,227,1387,668,60,"— Gust., gew. Kantonalbank-"
 3011034,1,310,1445,583,50,"direktor, Rabbenth. 212;"
-3011034,1,311,1498,586,44,Bur. als Verwalt. d. Bo=
+3011034,1,311,1498,586,44,Bur. als Verwalt. d. Bo-
 3011034,1,307,1550,589,52,"denkreditanst., Sptg. 129"
 3011034,1,227,1604,667,51,"— Igfr., M., Chocolade- u."
 3011034,1,309,1657,585,53,"Theeyandlg., Kramg. 210"
@@ -5748,13 +5748,13 @@ gaffe"
 3011035,1,349,834,683,52,"Lanz-Wyß F., Bierbr., Enge"
 3011035,1,457,878,356,60,257 (Felsenau)
 3011035,1,377,931,639,60,"— Jb., Vater, Engeh. 253"
-3011035,1,376,989,659,51,"— = Moser, Besizer d. Hotel"
+3011035,1,376,989,659,51,"— - Moser, Besizer d. Hotel"
 3011035,1,455,1040,581,45,"Victoria, Rabbenthal 204"
 3011035,1,377,1091,657,51,"— Jb., Bäcker, Spitg. 168"
 3011035,1,376,1138,655,58,"— Joh., Oberlehr., Mtt.110b"
 3011035,1,376,1193,659,55,"— J. U., Kaminfeger, Sul-"
 3011035,1,456,1244,283,51,genbach 83 b
-3011035,1,376,1294,655,59,"— = Strähl J. F., Privat.,"
+3011035,1,376,1294,655,59,"— - Strähl J. F., Privat.,"
 3011035,1,455,1343,325,58,Junkerng. 166
 3011035,1,376,1394,657,58,"— L. A. Lehrerin, Poſtg. 28"
 3011035,1,452,1451,583,50,"Commissionsgeschäft, Vil-"
@@ -5810,7 +5810,7 @@ gaffe"
 3011035,2,1186,1650,573,62,"negotiant, Marktgasse 70."
 3011035,2,1108,1705,655,55,"— neb. Studer, Marzieledr."
 3011035,2,1190,1757,375,63,74 (Sulgenbach)
-3011035,2,1108,1807,653,59,"— =Jäggi, G., 3ghg. 16 u. 18"
+3011035,2,1108,1807,653,59,"— -Jäggi, G., 3ghg. 16 u. 18"
 3011035,2,1108,1864,654,51,"— geb. Losenegger, Wittwe,"
 3011035,2,1185,1912,479,50,Waisenhausplag 246
 3011035,2,1108,1967,655,52,"— _u. Comp., Eisenhandlung,"
@@ -5847,7 +5847,7 @@ gaffe"
 3011036,1,258,1370,657,58,"— S. N., Gypser, Jkg. 165"
 3011036,1,258,1423,654,55,"— Baumgartner, Bureaulist,"
 3011036,1,337,1477,207,40,Matte 13
-3011036,1,323,1444,17,17,=
+3011036,1,323,1444,17,17,-
 3011036,1,256,1524,583,57,"— Joh., Spez., Matte 28"
 3011036,1,258,1577,652,57,"— Emma, Mod., Marktg. 58"
 3011036,1,259,1628,650,56,"— E. geb. Blank, Wascherin,"
@@ -5864,18 +5864,18 @@ gaffe"
 3011036,1,333,2199,553,51,"staurant Ryf, Zeughg. 6"
 3011036,1,234,2250,676,50,"Leibundgut G., Pastetenbäck,"
 3011036,1,332,2294,287,60,Reßlerg. 281
-3011036,1,328,2370,16,14,=
+3011036,1,328,2370,16,14,-
 3011036,1,257,2350,649,55,"— Imobersteg, Gottl. Negt.,"
 3011036,1,335,2405,572,50,"äuß. Bollw. 271a, Postgeb."
 3011036,1,334,2453,485,55,u. Kornhausplat 151
-3011036,2,954,297,683,54,"Leibundgut & Krafft, Garn="
+3011036,2,954,297,683,54,"Leibundgut & Krafft, Garn-"
 3011036,2,1058,349,579,50,"handlung en gros, Korn-"
 3011036,2,1059,394,318,57,hausplat 151
 3011036,2,987,449,657,54,"— gew. Oberr., Chrſtffg.186f"
 3011036,2,986,503,654,52,"— Kath., Näherin, Brng. 26"
 3011036,2,988,555,609,48,"— Casp., Müller, Lorr. 10"
 3011036,2,956,606,680,52,"Leibzig H., Weinhdl., Bg. 9/10"
-3011036,2,956,654,682,52,"Leizmann J., Dr., Kantons="
+3011036,2,956,654,682,52,"Leizmann J., Dr., Kantons-"
 3011036,2,1049,702,589,56,schullehrer und Sekundar-
 3011036,2,1059,756,580,54,"schul-Inspekt., Altnb. 170a"
 3011036,2,958,809,680,55,"Lejeune Jérome, Schneider,"
@@ -5885,16 +5885,16 @@ gaffe"
 3011036,2,987,1014,654,56,"— geb. Müller, Ellenwaaren-"
 3011036,2,1061,1063,553,59,"handlung, Spitalg. 134"
 3011036,2,960,1120,656,51,"Lenz, C. A., Schn., Brg. 26"
-3011036,2,1077,1169,562,54,"Zeitungsträgerin, Ger="
+3011036,2,1077,1169,562,54,"Zeitungsträgerin, Ger-"
 3011036,2,1066,1215,349,62,berngraben 142
 3011036,2,987,1274,655,53,"— E., Lehrerin, Kramg. 147"
 3011036,2,987,1326,655,51,"— Gottl., Fürſpr., Falken-"
 3011036,2,1063,1372,275,53,pläzli 217b
 3011036,2,962,1429,683,52,"Lenzinger Jak., Negt., Spital-"
 3011036,2,1064,1473,210,57,gasse 176
-3011036,2,986,1526,656,60,"— = Jecker B. Nikl., Negot.,"
+3011036,2,986,1526,656,60,"— - Jecker B. Nikl., Negot.,"
 3011036,2,1067,1580,249,53,Marktg. 44
-3011036,2,961,1631,684,54,"Leonhard, N., Lehrerin, Ge="
+3011036,2,961,1631,684,54,"Leonhard, N., Lehrerin, Ge-"
 3011036,2,1064,1682,429,57,rechtigkeitsgasse 98
 3011036,2,987,1732,655,58,"— Jakob, Schuhmachermstr.,"
 3011036,2,1066,1784,386,52,Weißenbühl 64 a
@@ -6022,7 +6022,7 @@ gaffe"
 3011038,1,301,1380,395,53,Speicherg. 6 kII.
 3011038,1,222,1430,657,59,"— C. Gust., Fahrpostbeamter,"
 3011038,1,297,1480,352,61,Aarbergerg. 22
-3011038,1,222,1539,655,51,"— = Leuba, Kondukt., inner."
+3011038,1,222,1539,655,51,"— - Leuba, Kondukt., inner."
 3011038,1,298,1589,302,42,Bollwerk 81.
 3011038,1,222,1634,657,63,"— J. N., Büchsenmach., Aar-"
 3011038,1,301,1691,325,57,bergergasse 18
@@ -6043,7 +6043,7 @@ gaffe"
 3011038,1,299,2413,244,58,tenhof 317
 3011038,1,222,2469,657,58,"— Alb., Schuhmachermstr.,"
 3011038,1,303,2523,357,51,Meggergasse 67
-3011038,2,935,300,683,51,"Lienhard, Sophie Elise, Da="
+3011038,2,935,300,683,51,"Lienhard, Sophie Elise, Da-"
 3011038,2,1040,353,575,54,"menschneiderin, Kßlg. 282"
 3011038,2,934,395,679,68,"Lier geb. Berger, Ww., Spez.,"
 3011038,2,1040,451,292,58,Spitalg. 136
@@ -6063,7 +6063,7 @@ gaffe"
 3011038,2,1037,1172,206,52,Höfli 211
 3011038,2,935,1222,681,63,"Linder, B., u. Güttinger,"
 3011038,2,1042,1279,577,57,"Schneider, Mezgerg. 74"
-3011038,2,963,1331,655,54,"— =v. Niederhäusern, Frau"
+3011038,2,963,1331,655,54,"— -v. Niederhäusern, Frau"
 3011038,2,1036,1384,586,51,"Marie, Spezerei- u. Tabak-"
 3011038,2,1038,1437,496,52,"handlung, Marktg. 53"
 3011038,2,962,1480,657,64,"— Anna Maria, gew. Lehrer.,"
@@ -6102,14 +6102,14 @@ gaffe"
 3011039,1,483,898,577,51,"tional, Schauplaßg. 206"
 3011039,1,405,949,655,52,"— Eveline, Lehrerin d. engl."
 3011039,1,482,1001,518,51,"Sprache, Hochschulgeb."
-3011039,1,375,1051,685,48,"Lob-Leweil, J., Band-, Mode="
+3011039,1,375,1051,685,48,"Lob-Leweil, J., Band-, Mode-"
 3011039,1,482,1101,579,54,"1. Merceriehdlg., Schau-"
 3011039,1,483,1148,310,59,playgasse 208
 3011039,1,374,1206,687,53,"Locher geb. Weber, Wittwe,"
 3011039,1,479,1254,336,52,Kramgasse 176
-3011039,1,403,1310,656,53,"— =Nydegger, J., Spezier.,"
+3011039,1,403,1310,656,53,"— -Nydegger, J., Spezier.,"
 3011039,1,482,1356,278,57,Kramg. 176
-3011039,1,404,1412,658,51,"— =Buk, K., Spez., Krg. 176"
+3011039,1,404,1412,658,51,"— -Buk, K., Spez., Krg. 176"
 3011039,1,406,1460,657,54,"— Jak., Schneider, Jdg. 127"
 3011039,1,405,1513,660,52,"— J. B., Schrein., Stald. 7"
 3011039,1,404,1565,658,50,"— Christ., Mechan., Mtt. 52"
@@ -6177,7 +6177,7 @@ gaffe"
 3011039,2,1221,2490,321,57,bergergasse 54
 3011040,1,199,348,696,55,"Luginbühl, Daniel, Stein-"
 3011040,1,305,397,591,58,"fuhrmann, Schoßhde. 101"
-3011040,1,222,452,669,51,"— =Liechti, Carl, Wollen- u."
+3011040,1,222,452,669,51,"— -Liechti, Carl, Wollen- u."
 3011040,1,305,502,591,52,Baumwollenwaarenhand-
 3011040,1,302,554,411,60,"lung, Längg. 337"
 3011040,1,222,609,668,54,"— Joh., Schuhmachermeiſt.,"
@@ -6334,7 +6334,7 @@ gaffe"
 3011041,2,1135,1423,652,58,"— Eugen, Banq., Judg. 125"
 3011041,2,1136,1476,651,56,"— Ad., mechan. Werkstätte,"
 3011041,2,1210,1530,354,40,Muesmatte 404
-3011041,2,1136,1577,648,57,"— = de Montet, Fr., Oberstl.,"
+3011041,2,1136,1577,648,57,"— - de Montet, Fr., Oberstl.,"
 3011041,2,1210,1627,417,59,Bundesgasse 185 c
 3011041,2,1136,1682,650,54,"— Rob., Christoffelg. 179 b"
 3011041,2,1135,1733,653,56,"— (von Cotterd), geb.v. Man-"
@@ -6422,11 +6422,11 @@ gaffe"
 3011042,2,1027,1544,513,58,Kramgaffe 215 u. 222
 3011042,2,950,1601,668,53,"— Ludw., Spengler, Keßler-"
 3011042,2,1027,1648,218,59,gasse 280
-3011042,2,951,1705,665,53,"— = Jucker, G., Bierwirth,"
+3011042,2,951,1705,665,53,"— - Jucker, G., Bierwirth,"
 3011042,2,1024,1745,347,73,Kramgaffe 207
 3011042,2,952,1810,512,53,"— Jos., Amtsnotar,"
 3011042,2,1029,1860,360,58,berngraben 142
-3011042,2,1513,1809,107,45,Ger=
+3011042,2,1513,1809,107,45,Ger-
 3011042,2,950,1909,644,62,"— N., Schuhm., Stald. 206"
 3011042,2,925,1963,694,63,"Matthiä, Buchhandlungsgeh.,"
 3011042,2,1035,2017,308,62,Gerechtg. 129
@@ -6444,7 +6444,7 @@ gaffe"
 3011043,1,400,319,679,55,"Mauderli J., Gürtler in der"
 3011043,1,503,369,577,56,"Telegr. - Werkst., Gerech-"
 3011043,1,507,421,344,57,tigkeitsgasse 98
-3011043,1,675,391,16,16,=
+3011043,1,675,391,16,16,-
 3011043,1,428,472,651,54,"— J. J. F., Bankangestellter,"
 3011043,1,501,523,334,55,Seramgasse 218
 3011043,1,401,571,673,59,"Mauderer, G. M., Böttcher,"
@@ -6527,7 +6527,7 @@ gaffe"
 3011043,2,1237,2095,360,62,Herrengasse 308
 3011043,2,1159,2150,649,57,"— Gottfr., Schuhmchr., Poſt-"
 3011043,2,1236,2203,183,58,gasse 24
-3011043,2,1236,2275,24,17,=
+3011043,2,1236,2275,24,17,-
 3011043,2,1262,2253,548,54,"Fröhlich, gem. Schönegg-"
 3011043,2,1237,2301,518,66,"wirth, Altenberg 115 a"
 3011043,2,1138,2352,671,61,"Meckle, Chr., Schuhm., Aar-"
@@ -6578,7 +6578,7 @@ gaffe"
 3011044,1,304,2425,373,56,tigkeitsgaffe 117
 3011044,1,225,2477,662,58,"— J. A. R., gew. Subst. der"
 3011044,1,305,2531,579,51,"Einw.-Polizei, Grchig. 70"
-3011044,2,934,325,684,56,"Merz, Heinr., Mehl- u. Brod="
+3011044,2,934,325,684,56,"Merz, Heinr., Mehl- u. Brod-"
 3011044,2,1034,372,503,58,"händler, Keßlerg. 257"
 3011044,2,960,426,660,54,"— J. R., Schreiner u. Glaser"
 3011044,2,1038,476,247,53,Marziele 4
@@ -6656,7 +6656,7 @@ gaffe"
 3011045,1,529,1795,408,54,"lung, Kramg. 151"
 3011045,1,580,1846,228,39,ünerwadel
 3011045,1,524,1890,375,57,Schauplagg. 221
-3011045,1,529,1867,7,9,=
+3011045,1,529,1867,7,9,-
 3011045,1,910,1846,176,51,"Wittwe,"
 3011045,1,452,1944,636,63,"— Alb., Oberzolldirekt., Mat-"
 3011045,1,523,1995,234,39,tenhof 302
@@ -6688,7 +6688,7 @@ gaffe"
 3011045,2,1166,1048,635,49,"— L., Eisennegot. (Meyer"
 3011045,2,1241,1098,561,50,"u. Tritschler), Mezger-"
 3011045,2,1240,1142,204,53,gaffe 134
-3011045,2,1239,1217,18,13,=
+3011045,2,1239,1217,18,13,-
 3011045,2,1165,1192,636,57,"— Bischoff, Bundesg. 236 c"
 3011045,2,1166,1245,634,53,"— Jb., Gefangenwärter im"
 3011045,2,1240,1295,246,47,Käfichthurm
@@ -6795,7 +6795,7 @@ gaffe"
 3011046,2,969,2013,680,54,"Monnier, Spengl., 2dh. 184 4g"
 3011046,2,966,2057,686,64,"Monteil J. E., Schirmfabri-"
 3011046,2,1071,2110,381,59,"kant, Marktg. 91"
-3011046,2,968,2169,686,44,"de Montet, Emanuel, Bundes="
+3011046,2,968,2169,686,44,"de Montet, Emanuel, Bundes-"
 3011046,2,1071,2221,584,51,gaffe 185c (Prokuraträger
 3011046,2,1071,2265,579,59,der Basler Handelsbank)
 3011046,2,968,2323,686,53,"Moos, J. M., Negot., Neuen-"
@@ -6809,7 +6809,7 @@ gaffe"
 3011047,1,479,459,52,27,300
 3011047,1,374,494,352,53,Morell Ingen.
 3011047,1,845,292,200,52,or prech
-3011047,1,958,351,91,41,Ben=
+3011047,1,958,351,91,41,Ben-
 3011047,1,884,392,163,44,Bureau
 3011047,1,839,491,206,53,Marziele-
 3011047,1,478,540,570,57,"drittet, Weißenbühl 53 L"
@@ -6850,7 +6850,7 @@ gaffe"
 3011047,1,479,2253,466,44,Lorraine 153 u. 164
 3011047,1,377,2302,671,56,"v. Morlot-Ingilby Ww., Jun-"
 3011047,1,483,2349,300,61,ferngasse 150
-3011047,1,476,2429,21,13,=
+3011047,1,476,2429,21,13,-
 3011047,1,403,2398,645,66,"— Kern, Wwe., Kirchg. 265"
 3011047,1,404,2448,595,60,"— Marie, Altenberg 174 b"
 3011047,2,1097,287,665,54,"v. Morlot, M. E. A., Jkg. 150"
@@ -6941,7 +6941,7 @@ gaffe"
 3011048,1,247,2320,664,58,"Mühlebach, Elise, geb. Hunzi-"
 3011048,1,350,2373,540,45,"ker, Wwe. des Dr. med."
 3011048,1,344,2426,272,50,Aarberg. 78
-3011048,2,1225,337,20,15,=
+3011048,2,1225,337,20,15,-
 3011048,2,958,322,667,47,"Mühlemann Schwab, Haupt-"
 3011048,2,1059,365,563,52,kassier der Jura-Bern-
 3011048,2,1059,420,542,47,"Bahn, Junkerngasse 153"
@@ -6950,18 +6950,18 @@ gaffe"
 3011048,2,1060,570,413,52,rechtigkeitsgasse 78
 3011048,2,959,617,661,53,"Mühlethaler, Gottlieb, Eisen-"
 3011048,2,1060,671,563,50,"bahnkondukteur, gg. 281"
-3011048,2,960,719,665,53,"Mühlhaupt, H. & Sohn, geo="
+3011048,2,960,719,665,53,"Mühlhaupt, H. & Sohn, geo-"
 3011048,2,1058,769,565,53,graphisch topographisches
 3011048,2,1062,815,561,54,"Institut, obere Villette"
 3011048,2,1058,868,305,49,(bei d. Linde)
-3011048,2,1262,790,16,12,=
+3011048,2,1262,790,16,12,-
 3011048,2,959,912,663,61,"Mühlheim Joh., Sekret. d. Ar-"
 3011048,2,1058,968,564,49,"mendirektion, Bollw. 260"
 3011048,2,1059,1020,309,49,(Strafanstalt)
 3011048,2,960,1066,661,55,"v. Mülinen - v. Mutach E. F.,"
 3011048,2,1059,1116,565,55,Gerechtigkg. 95 und Mar-
 3011048,2,1055,1166,546,55,zieledr. 75 (Sulgenrain)
-3011048,2,1046,1240,16,14,=
+3011048,2,1046,1240,16,14,-
 3011048,2,983,1219,641,50,"— Gurowsky, Berchth. Rud.,"
 3011048,2,1062,1272,412,49,Gerechtigkeitsg. 98
 3011048,2,984,1318,641,52,"— Andr., Bäcker, Kßlrg. 287"
@@ -6980,7 +6980,7 @@ gaffe"
 3011048,2,984,1973,639,49,"— Dr.Chr., Apoth.,Kring.181"
 3011048,2,984,2017,638,58,"— & Häberli, Spezereihlg.,"
 3011048,2,1055,2070,272,55,Kramg. 191
-3011048,2,983,2118,635,57,"— = Käser, J. Jb., Spez.,"
+3011048,2,983,2118,635,57,"— - Käser, J. Jb., Spez.,"
 3011048,2,1062,2169,557,55,Marktg. 56 u. Kramg. 191
 3011048,2,983,2219,633,54,"— u. Roschüz, Fabrik. künstl."
 3011048,2,1053,2271,567,50,Mineralwasser äuß. Bollw.
@@ -7041,7 +7041,7 @@ gaffe"
 3011049,2,1130,566,641,49,"— Chr. Fr., Schuhmacher,"
 3011049,2,1210,611,467,60,Schüßengäßchen 10 b
 3011049,2,1132,680,31,26,— 
-3011049,2,1193,685,22,16,=
+3011049,2,1193,685,22,16,-
 3011049,2,1223,666,548,48,"Behrens Friedr., Com-"
 3011049,2,1210,714,564,55,"missionäru. Waarenagent,"
 3011049,2,1210,766,245,46,Holligen 99
@@ -7058,7 +7058,7 @@ gaffe"
 3011049,2,1131,1314,638,55,"— Wilh., Schlosser, Brückf."
 3011049,2,1207,1365,567,57,230d (Abt. Spitalg. 134)
 3011049,2,1131,1419,639,49,"— A., Sohn, Glashandlung,"
-3011049,2,1206,1465,564,54,Käsichgäßiein 95 u. Ge=
+3011049,2,1206,1465,564,54,Käsichgäßiein 95 u. Ge-
 3011049,2,1202,1517,416,55,rechtigkeitsgasse 97
 3011049,2,1130,1566,641,55,"— geb. Gruber, Wwe. d."
 3011049,2,1206,1618,565,55,"Zeughausverwalter, Jun-"
@@ -7066,14 +7066,14 @@ gaffe"
 3011049,2,1130,1718,633,52,"— Carl Friedr., Mech. in d."
 3011049,2,1204,1767,566,55,"Telegr. Werkstätte, Kram-"
 3011049,2,1205,1820,196,50,gasse 141
-3011049,2,1367,1792,9,13,=
+3011049,2,1367,1792,9,13,-
 3011049,2,1130,1872,640,51,"— Jak., Milchhändler, Läng-"
 3011049,2,1204,1917,225,57,gasse 208i
 3011049,2,1131,1970,612,53,"— Sam., Krämer, Brg. 21"
 3011049,2,1131,2015,614,60,"— Ant., Abwart, Aarbg. 18"
 3011049,2,1131,2070,639,58,"— Joh., Bäckermst., Länggaß-"
 3011049,2,1205,2120,448,52,Brittel 184k (Linde)
-3011049,2,1129,2172,642,49,"— Joh. Sam., Schneider="
+3011049,2,1129,2172,642,49,"— Joh. Sam., Schneider-"
 3011049,2,1208,2216,382,62,"meister, Matte 31"
 3011049,2,1130,2273,642,53,"— Joh., Angest. d. Finanz-"
 3011049,2,1205,2322,565,54,"direktion, Sulgenrainhü-"
@@ -7147,7 +7147,7 @@ gaffe"
 3011050,2,1071,1337,567,57,"Vorhangstoffen, £rr. 208 e"
 3011050,2,976,1387,658,57,"v. Muralt - du Houlley, Frau,"
 3011050,2,1073,1436,309,59,Junferng. 163
-3011050,2,997,1494,640,50,"— = v. Kirchberger, D. F. C.,"
+3011050,2,997,1494,640,50,"— - v. Kirchberger, D. F. C.,"
 3011050,2,1075,1541,288,50,Spitalg. 154
 3011050,2,999,1592,637,47,"— - v. Tavel, N. A., Jun-"
 3011050,2,1074,1639,230,55,ferng. 164
@@ -7210,7 +7210,7 @@ gaffe"
 3011051,1,467,2397,208,41,Lorr. 149
 3011051,2,1085,295,662,48,"Neuenschwander, Jakob Carl,"
 3011051,2,1189,345,503,52,"Journ., Altenberg 163"
-3011051,2,1113,387,638,58,"— = Schindler, Schröpferin,"
+3011051,2,1113,387,638,58,"— - Schindler, Schröpferin,"
 3011051,2,1187,442,296,52,"Matte, 82/83"
 3011051,2,1112,487,640,62,"— Friedr., Holzh., Matte 75"
 3011051,2,1112,540,639,57,"— J., Dienstm., Mtt. 82/83"
@@ -7230,7 +7230,7 @@ gaffe"
 3011051,2,1188,1240,561,55,"Ablage Aarbergerg. 18, b."
 3011051,2,1192,1293,200,51,Stauffer.
 3011051,2,1112,1332,638,64,"— Gottl., Dachd., Sandr. 41"
-3011051,2,1112,1385,636,60,"— =Ducart, E. Fr., Angest."
+3011051,2,1112,1385,636,60,"— -Ducart, E. Fr., Angest."
 3011051,2,1189,1441,562,49,"der eidg. Militärkanzlei,"
 3011051,2,1186,1485,442,63,Zähringerstraße 347
 3011051,2,1112,1532,641,62,"— Saml., Abwart d. Kan-"
@@ -7241,7 +7241,7 @@ gaffe"
 3011051,2,1112,1790,639,58,"— Fasnacht, Emil, Negot.,"
 3011051,2,1189,1834,560,64,Christoffelgaffe 179 b und
 3011051,2,1189,1895,260,46,Inselscheuer
-3011051,2,1193,1965,19,14,=
+3011051,2,1193,1965,19,14,-
 3011051,2,1225,1946,524,47,"Ruply, Eugen, Negot.,"
 3011051,2,1187,1987,460,62,Christoffelgasse 179 b
 3011051,2,1086,2042,664,55,"Ney 2., Bedienter, Marktg. 69"
@@ -7364,7 +7364,7 @@ gaffe"
 3011053,1,479,1283,423,59,Gerechtigkeitsg. 108
 3011053,1,400,1332,633,58,"— Ch., Milchhdlr., Spital-"
 3011053,1,479,1383,208,55,gasse 158
-3011053,1,477,1459,17,14,=
+3011053,1,477,1459,17,14,-
 3011053,1,399,1435,635,51,"— Ernst, Feinwasch. Pstg.24"
 3011053,1,400,1485,637,48,"— Alb., Bureauangestellter,"
 3011053,1,477,1534,341,51,Mattenenge 9b
@@ -7375,7 +7375,7 @@ gaffe"
 3011053,1,478,1782,205,44,hof 312 a
 3011053,1,375,1830,655,53,"Nyffeler, A., Lumpensammler,"
 3011053,1,477,1882,193,39,Matte 94
-3011053,1,478,1952,18,13,=
+3011053,1,478,1952,18,13,-
 3011053,1,503,1925,529,58,"Balli, Lingere, Neuen-"
 3011053,1,476,1976,204,58,gaffe 102
 3011053,1,399,2025,632,56,"— Fr., Hufschmied, Bg. 16"
@@ -7533,7 +7533,7 @@ gaffe"
 3011055,1,353,1042,660,51,"Perrenoud Ul., Uhrenzeiger-"
 3011055,1,453,1088,558,53,"fabrik., Wohn. Christoffel-"
 3011055,1,452,1142,240,49,gasse 235 c
-3011055,1,438,1211,18,13,=
+3011055,1,438,1211,18,13,-
 3011055,1,374,1189,632,52,"— Würfelin u. Comp., Fabr."
 3011055,1,455,1237,557,53,von Uhrenbestandtheilen in
 3011055,1,456,1291,224,45,Mattenhof
@@ -7587,14 +7587,14 @@ gaffe"
 3011055,2,1161,1427,553,60,"Handlung, Kramgasse 208"
 3011055,2,1060,1481,646,55,"Peytrignet, L. S., Angest. d."
 3011055,2,1158,1531,551,54,"Postdepartem., Krmg. 172"
-3011055,2,1080,1578,632,55,"— = Steffen, A. M., Damen-"
+3011055,2,1080,1578,632,55,"— - Steffen, A. M., Damen-"
 3011055,2,1157,1626,522,57,"schneiderin, Kramg. 172"
 3011055,2,1058,1682,653,51,"Pezolt H., Kantonsschullehrer,"
 3011055,2,1155,1727,357,54,Aarzielehof 24 1
 3011055,2,1058,1773,655,60,"Pfäffli, Chr., Schrein., Lor. 28"
 3011055,2,1057,1826,650,55,"Pfander geb.Lehmann, Wittwe,"
 3011055,2,1157,1874,496,57,"Privat., Gerechtg. 128"
-3011055,2,1081,1926,631,54,"— = v. Werdt, Ed., Kantons-"
+3011055,2,1081,1926,631,54,"— - v. Werdt, Ed., Kantons-"
 3011055,2,1156,1978,557,50,"schullehrer und Dozent,"
 3011055,2,1155,2025,312,52,Marziele 23 b
 3011055,2,1059,2079,651,49,"Pfändler, J. E. L., Ingen."
@@ -7625,7 +7625,7 @@ gaffe"
 3011056,1,335,1073,550,63,"fecker, Junkerngasse 148"
 3011056,1,259,1123,653,65,"— Louise, Lehrerin, Aarber-"
 3011056,1,335,1176,257,61,gergasse 33
-3011056,1,260,1224,651,64,"— = Bay, Rosa, Nähmaschi-"
+3011056,1,260,1224,651,64,"— - Bay, Rosa, Nähmaschi-"
 3011056,1,335,1278,577,61,"nenhandlung, Matte 42 d"
 3011056,1,340,1331,509,57,und Nyffligäßchen 113
 3011056,1,340,1378,573,64,"Nud., Schuster, Mtt. 80"
@@ -7661,7 +7661,7 @@ gaffe"
 3011056,2,1066,656,272,48,Lorraine 27
 3011056,2,963,707,677,59,"Platel, Daniel, Weinnegot.,"
 3011056,2,1063,747,335,74,Kramgaffe 213
-3011056,2,991,805,651,65,"— = Fischer, Ls., Krmg. 213"
+3011056,2,991,805,651,65,"— - Fischer, Ls., Krmg. 213"
 3011056,2,990,855,581,66,"— Adolf, Kramgasse 213"
 3011056,2,991,908,650,59,"— Edm., Chemiker, Alten-"
 3011056,2,1066,959,445,61,berg 131 (Belvoir)
@@ -7675,19 +7675,19 @@ gaffe"
 3011056,2,1066,1368,354,63,Brunngasse 1 k
 3011056,2,966,1418,679,63,"Pochon A., Goldschm., Kram-"
 3011056,2,1067,1472,574,59,gasse 198 u. Mezgerg. 89
-3011056,2,991,1520,651,60,"— Ed., Angest. d. Bundes="
+3011056,2,991,1520,651,60,"— Ed., Angest. d. Bundes-"
 3011056,2,1068,1574,482,59,"kanzlei, Judeng. 126"
 3011056,2,966,1623,677,62,"Pölsterli S., Schreibmaterial-"
 3011056,2,1065,1678,478,58,"handl., Meggerg. 73"
 3011056,2,965,1728,675,60,"Portenier, M. E., Schneiderin,"
 3011056,2,1070,1782,265,57,Gerechtg. 74
-3011056,2,1071,1858,14,14,=
+3011056,2,1071,1858,14,14,-
 3011056,2,991,1832,650,57,"— Lüscher, Handelsmann,"
 3011056,2,1068,1884,334,58,Kramgasse 194
 3011056,2,991,1933,653,58,"— -Lüscher, Frau, (Assoc. von"
 3011056,2,1065,1982,579,65,A. Flügel & Cp.) Kram-
 3011056,2,1068,2037,209,57,gasse 194
-3011056,2,995,2113,90,18,(a) =
+3011056,2,995,2113,90,18,(a) -
 3011056,2,1096,2085,518,62,"Mai, Wwe., Poſtg. 38"
 3011056,2,966,2135,671,67,"Portmann, N., Schneider,"
 3011056,2,1069,2189,511,63,Gerechtigkeitsgaffe 145
@@ -7724,7 +7724,7 @@ gaffe"
 3011057,1,435,1513,557,54,"Sahli, Wirth i. Militär-"
 3011057,1,420,1565,498,59,"garten, Altenberg 116"
 3011057,1,343,1531,32,28,— 
-3011057,1,415,1539,18,16,=
+3011057,1,415,1539,18,16,-
 3011057,1,341,1614,655,60,"— M. N. L., Ingenieur,"
 3011057,1,421,1665,328,50,Stadtbach 177
 3011057,1,340,1721,659,54,"— J. S., Uhrenzeigerarbei-"
@@ -7837,7 +7837,7 @@ gaffe"
 3011058,2,933,601,686,63,"Reber, Fr., Lehenmann, Schoß-"
 3011058,2,1035,655,197,49,halde 42
 3011058,2,959,709,656,55,"— X., Thierarzt, Neueng 111"
-3011058,2,959,761,658,56,"— =Duperret, Frau, Schneid.,"
+3011058,2,959,761,658,56,"— -Duperret, Frau, Schneid.,"
 3011058,2,1036,809,289,59,Neueng. 111
 3011058,2,960,863,656,52,"— Ulr., Pächter, Milch- und"
 3011058,2,1035,911,292,58,"Käshändler,"
@@ -7893,7 +7893,7 @@ gaffe"
 3011059,1,406,1157,659,56,"— Rob., Schneider, Brg. 5"
 3011059,1,405,1210,653,59,"— geb. Steinegger, Spital-"
 3011059,1,487,1260,212,53,gasse 129
-3011059,1,487,1334,18,14,=
+3011059,1,487,1334,18,14,-
 3011059,1,507,1309,550,57,"Stettler Friedr., Negot.,"
 3011059,1,487,1360,304,57,Spitalg. 129
 3011059,1,405,1409,654,66,"— A., Schweinmgg. rr. 161"
@@ -7960,7 +7960,7 @@ gaffe"
 3011059,2,1213,2274,550,60,"vatier, Bundesgasse 225"
 3011059,2,1137,2327,647,59,"— Karussy, Moriz, Redakt.,"
 3011059,2,1213,2384,294,42,Lorraine 206
-3011059,2,1213,2353,17,16,=
+3011059,2,1213,2353,17,16,-
 3011059,2,1137,2424,653,70,"— Gust., Journaliſt, Kram-"
 3011059,2,1214,2481,203,59,gaffe 215
 3011060,1,177,319,685,52,"de Reynier Heinr., Privatier,"
@@ -8005,7 +8005,7 @@ gaffe"
 3011060,1,188,2321,679,57,"Rieben S., Instrukt., Brg. 3"
 3011060,1,186,2374,681,64,"Rieder Spiegelberg, Negot.,"
 3011060,1,285,2430,322,52,Marktgasse 41
-3011060,1,340,2399,19,16,=
+3011060,1,340,2399,19,16,-
 3011060,1,212,2483,651,50,"— & Simmen, Buchdrucker,"
 3011060,1,286,2527,455,64,Hirschengraben 171 i
 3011060,1,220,2612,363,32,Adreßkalender für 1875
@@ -8020,7 +8020,7 @@ gaffe"
 3011060,2,1021,721,424,59,Bundesgasse 185 b
 3011060,2,945,777,659,54,"— P. N. F., Schneidermst.,"
 3011060,2,1023,831,291,39,Stalden 219
-3011060,2,1057,913,18,16,=
+3011060,2,1057,913,18,16,-
 3011060,2,918,888,683,58,"Niedo Marti, J., Muſikus,"
 3011060,2,1023,944,450,57,Schauplazgasse 214
 3011060,2,920,1010,683,52,"Riesen J., Vater, gew. Schuh-"
@@ -8078,7 +8078,7 @@ gaffe"
 3011061,1,379,1351,667,53,"— Sophie. Mod., Mezzg. 112"
 3011061,1,379,1397,669,61,"— Aug., Autogr. d. Štaats-"
 3011061,1,457,1449,408,57,"kanzlei, Posta. 39"
-3011061,1,458,1578,14,15,=
+3011061,1,458,1578,14,15,-
 3011061,1,464,1506,583,53,"Prof., Dr., Neueng. 113 b"
 3011061,1,379,1561,665,46,"— Schnell, Fr., Lehrer d."
 3011061,1,452,1607,595,57,"Realschule, Holligdr. 99 a"
@@ -8116,7 +8116,7 @@ gaffe"
 3011061,2,1123,984,31,51,— 
 3011061,2,1222,984,564,59,"Brunner K. E., Privat.,"
 3011061,2,1204,1034,253,57,Junkg. 174
-3011061,2,1207,1091,584,55,"= v. Mülinen, C. F. E.,"
+3011061,2,1207,1091,584,55,"- v. Mülinen, C. F. E.,"
 3011061,2,1202,1146,562,51,"Architekt, Junkerng. 174"
 3011061,2,1102,1193,686,55,"Nogenmoser, J. A., Nacht-"
 3011061,2,1203,1245,583,52,wächter in der Spinnerei
@@ -8229,7 +8229,7 @@ gaffe"
 3011062,2,976,2236,664,53,"— Gottfr., Wirth z. Schwei-"
 3011062,2,1052,2293,585,49,zerhalle und zum neuen
 3011062,2,1058,2341,187,48,Museum
-3011062,2,976,2390,661,59,"— Joh., Holzhauer, Aarber="
+3011062,2,976,2390,661,59,"— Joh., Holzhauer, Aarber-"
 3011062,2,1053,2445,261,52,gergasse 30
 3011062,2,977,2494,661,55,"— Joh., Fuhrm., Marz. 30 a"
 3011063,1,290,320,701,59,"Roth, Augustine, Cigarren-"
@@ -8260,7 +8260,7 @@ gaffe"
 3011063,1,313,1634,678,55,"— Nift., Maler, Langm. 230"
 3011063,1,312,1689,676,55,"— geb. Lämmlin N., Wasch.,"
 3011063,1,391,1741,517,56,"Längın, 230 (Pelikan)"
-3011063,1,511,1870,14,14,=
+3011063,1,511,1870,14,14,-
 3011063,1,312,1794,675,55,"— J. J., Rechnungsf. der"
 3011063,1,394,1844,507,58,"Just. Dir., Matte 65"
 3011063,1,312,1895,677,59,"— Jak. Dienstm., Brunnad.5"
@@ -8299,7 +8299,7 @@ gaffe"
 3011063,2,1149,1367,329,56,bergbad 156 a
 3011063,2,1176,1420,565,58,"Maßhardt, G., Wirth,"
 3011063,2,1149,1475,255,55,Kafidig. 23
-3011063,2,1067,1440,98,28,— =
+3011063,2,1067,1440,98,28,— -
 3011063,2,1065,1527,675,59,"— M., Hebamme, Keßly. 239"
 3011063,2,1067,1579,677,57,"— Gottlieb, Weinnegotiant,"
 3011063,2,1146,1630,331,62,Marktgasse 53
@@ -8349,7 +8349,7 @@ gaffe"
 3011064,1,310,1624,425,59,"polizei, Matte 42 c"
 3011064,1,207,1691,683,56,"Ruef, Wwe., Wirthin b. Linde,"
 3011064,1,308,1742,312,58,Hollligen 158
-3011064,1,340,1832,13,14,=
+3011064,1,340,1832,13,14,-
 3011064,1,206,1809,687,55,"Rueff Großenbacher, Friedr.,"
 3011064,1,311,1858,585,58,Angest. b. Hrn. Architekt
 3011064,1,314,1911,438,57,"Diwy, Kirchg. 263"
@@ -8494,7 +8494,7 @@ gaffe"
 3011065,2,1171,2340,410,46,Gerbernlaube 114
 3011065,2,1088,2393,669,59,"— Joh., Gypsermſtr., Läng-"
 3011065,2,1167,2440,187,60,gap 283
-3011065,2,1088,2497,673,54,"— Bend., Lohnwasch., Läng="
+3011065,2,1088,2497,673,54,"— Bend., Lohnwasch., Läng-"
 3011065,2,1168,2548,252,57,gasse 256ć
 3011066,1,227,304,687,50,"Sahli, Fr., Schrein., Postg.28"
 3011066,1,226,355,687,52,"Sahm A., Küaliw.u. Koſtgeb.,"
@@ -8546,7 +8546,7 @@ gaffe"
 3011066,2,1069,346,567,60,"wascher, Altenberg 176 c"
 3011066,2,992,402,666,53,"— Chr., Bahnwärter, Schoß-"
 3011066,2,1068,446,260,58,halde 106 d
-3011066,2,993,507,658,53,"— = Hurni, Johann, Pächter,"
+3011066,2,993,507,658,53,"— - Hurni, Johann, Pächter,"
 3011066,2,1067,555,323,54,Altenberg 176
 3011066,2,967,610,372,53,"Sarasin, Sarl,"
 3011066,2,1068,656,324,61,Kirchgasse 262
@@ -8576,7 +8576,7 @@ gaffe"
 3011066,2,991,1854,667,53,"— -Kurth, Emil, Buchhalter"
 3011066,2,1068,1905,589,56,d. mechanisch. Seidenstoff-
 3011066,2,1069,1958,574,54,"weberei, Länagasse 199 b"
-3011066,2,967,2008,691,53,"Schädler E., Dr. Med., Neuen="
+3011066,2,967,2008,691,53,"Schädler E., Dr. Med., Neuen-"
 3011066,2,1069,2056,251,63,gasse 113 b
 3011066,2,967,2110,693,60,"Schäfer, M., Abwart d. Ler-"
 3011066,2,1070,2162,560,58,"berschule, Schauplg. 234"
@@ -8697,7 +8697,7 @@ gaffe"
 3011068,1,317,1242,174,36,adern 9
 3011068,1,237,1289,660,50,"— Louise, Modiste u. Weiß-"
 3011068,1,318,1340,515,52,"näherin, Aarbergg. 54"
-3011068,1,236,1388,661,55,"— J. Nud., Abwart d. Lorr.="
+3011068,1,236,1388,661,55,"— J. Nud., Abwart d. Lorr.-"
 3011068,1,314,1438,583,59,"Baugesellschaft, Lorr. 145"
 3011068,1,237,1564,33,27,— 
 3011068,1,236,1498,665,51,"— Chr., Schneider, Längg.193"
@@ -8837,7 +8837,7 @@ gaffe"
 3011069,2,1179,1493,578,48,und Kaffeemühlenrepara-
 3011069,2,1178,1538,577,51,"teur, Stalten 14 und"
 3011069,2,1181,1595,208,41,Matte 42
-3011069,2,1099,1641,659,59,"— J. U., Mezger, Gerechtig="
+3011069,2,1099,1641,659,59,"— J. U., Mezger, Gerechtig-"
 3011069,2,1177,1693,287,54,feitsgasse 67
 3011069,2,1099,1744,660,61,"— A., Schlosser, Speichg. 6b"
 3011069,2,1099,1793,658,60,"— Fr. W., Lehenm., Alten-"
@@ -8908,7 +8908,7 @@ gaffe"
 3011070,2,1052,463,586,48,"der Strafanstalt, Matte 30"
 3011070,2,951,513,451,53,"Schmid Sprüngli,"
 3011070,2,1051,560,317,63,Gurteng. 231
-3011070,2,1131,533,18,16,=
+3011070,2,1131,533,18,16,-
 3011070,2,1444,515,167,41,Wittwe
 3011070,2,974,613,661,58,"— Em., Lehrerin, Bundes-"
 3011070,2,1051,664,215,59,gaffe 224
@@ -9100,7 +9100,7 @@ K. N."
 3011072,2,1036,838,310,44,Bollwerk 266
 3011072,2,957,889,663,56,"— Hrch., eidg. Oberfeldarzt,"
 3011072,2,1035,941,346,55,Bärenplag 242
-3011072,2,956,996,655,53,"— =Schmid Ed., Postrevis.,"
+3011072,2,956,996,655,53,"— -Schmid Ed., Postrevis.,"
 3011072,2,1035,1044,396,56,Mattenhof 306 b
 3011072,2,957,1097,663,58,— Ros. Marg. Alb Grchg. 102
 3011072,2,957,1149,665,57,"— J., Bezirks-Oberförster,"
@@ -9108,9 +9108,9 @@ K. N."
 3011072,2,936,1251,688,61,"Schöb, Fidel, Postcommis,"
 3011072,2,1036,1300,376,60,Käfichgäßlein 25
 3011072,2,934,1359,687,54,"Schobert, R. V. F. W., Apo-"
-3011072,2,1037,1411,582,51,theker (Pharmacie Wild=
+3011072,2,1037,1411,582,51,theker (Pharmacie Wild-
 3011072,2,1035,1463,456,53,bolz b. Zeitglocken)
-3011072,2,935,1515,687,56,"Schoch, R., Gärtner, Schoß="
+3011072,2,935,1515,687,56,"Schoch, R., Gärtner, Schoß-"
 3011072,2,1033,1562,475,60,halde 30 (Obstberg)
 3011072,2,956,1612,664,59,"— J. Hch., Direkt. d. Staats-"
 3011072,2,1035,1671,489,54,"bahn, Speicherg. 6n"
@@ -9118,7 +9118,7 @@ K. N."
 3011072,2,1031,1771,194,52,feld 233
 3011072,2,931,1830,685,53,"Schönauer J. J., Theaterkass.,"
 3011072,2,1031,1880,325,52,Marktgasse 57
-3011072,2,1229,1953,23,14,=
+3011072,2,1229,1953,23,14,-
 3011072,2,929,1932,689,51,"Schönemann Zbinden, Joh."
 3011072,2,1032,1981,425,57,"Baltb., Postg. 42"
 3011072,2,928,2028,686,68,"Schönenberger, J. A., Mühle-"
@@ -9131,7 +9131,7 @@ K. N."
 3011072,2,955,2348,657,53,"— Frau, Brodier., Poſt. 42"
 3011072,2,956,2401,657,50,"— Anna Elise, Schneiderin,"
 3011072,2,1029,2451,322,55,Neuengasse 91
-3011072,2,956,2501,658,57,"— Ch., Milchhändler, Gerech="
+3011072,2,956,2501,658,57,"— Ch., Milchhändler, Gerech-"
 3011072,2,1027,2554,595,57,tigktsg. 139u. Kramg. 182.
 3011073,1,664,328,381,49,"Puppenmacherin,"
 3011073,1,354,328,299,49,"Schöni, Elise,"
@@ -9339,7 +9339,7 @@ K. N."
 3011075,1,834,1370,165,56,Linden-
 3011075,1,346,1470,654,58,"— Joh., Schrifts., Alten-"
 3011075,1,424,1519,204,56,berg 143
-3011075,1,420,1600,21,12,=
+3011075,1,420,1600,21,12,-
 3011075,1,345,1577,653,51,"— Steinhauer, Frau Dr.,"
 3011075,1,422,1623,290,60,Spitalg. 149
 3011075,1,345,1681,653,49,"— Fr., Fürsp. u. Amtsnotar,"
@@ -9349,7 +9349,7 @@ K. N."
 3011075,1,422,1878,382,54,Rathhauspl. 106
 3011075,1,346,1931,397,59,— geb. Schwab
 3011075,1,421,1986,364,50,Langgasse 209 r
-3011075,1,636,2107,22,15,=
+3011075,1,636,2107,22,15,-
 3011075,1,835,1934,163,47,"Maria,"
 3011075,1,345,2034,649,53,"— geb. Stuber, Matten-"
 3011075,1,419,2085,577,52,Marziele Straße 137 c
@@ -9389,7 +9389,7 @@ K. N."
 3011075,2,1155,1520,333,57,Brunngasse 17
 3011075,2,1076,1572,649,61,"— Marie, Ellenwaarenhndl.,"
 3011075,2,1155,1622,215,56,Poſtg. 35
-3011075,2,1269,1697,15,12,=
+3011075,2,1269,1697,15,12,-
 3011075,2,1049,1676,673,54,"Siegerist Ziegler, B., und"
 3011075,2,1153,1726,569,59,"Sohn, Spengl., Neuen-"
 3011075,2,1150,1777,186,55,gasse 88
@@ -9424,7 +9424,7 @@ K. N."
 3011076,1,282,1072,435,51,"Hdlg., Marktg. 43"
 3011076,1,206,1121,668,51,"— Gebr., Baumwollenwaar.-"
 3011076,1,283,1171,460,56,"Handi., Marktg. 67"
-3011076,1,204,1227,672,56,"— Frau, Zuckerbäck., Gerech="
+3011076,1,204,1227,672,56,"— Frau, Zuckerbäck., Gerech-"
 3011076,1,284,1279,352,56,tigkeitsgasse 88
 3011076,1,178,1327,698,65,"Sillimann geb. Luz, Sophie,"
 3011076,1,295,1390,530,48,"privat., Stadtb. 178 1"
@@ -9461,7 +9461,7 @@ K. N."
 3011076,2,957,648,673,55,"— geb. v. Sinner, Am., Jun-"
 3011076,2,1033,702,572,54,ferng. 178 u. Schoßh. 75
 3011076,2,957,754,648,50,"— Frl. Eug., Spitala. 155"
-3011076,2,957,804,674,56,"— =v. Mutach Nud., Oberstl.,"
+3011076,2,957,804,674,56,"— -v. Mutach Nud., Oberstl.,"
 3011076,2,1038,855,575,60,Präsident d. Burgerrathes
 3011076,2,1035,907,595,55,"Holligendrittel 151, Abl."
 3011076,2,1035,963,594,54,"Wacker, Bäcker, Mrktg. 82"
@@ -9470,7 +9470,7 @@ K. N."
 3011076,2,956,1124,674,53,"— Wurstemberger R., Archit.,"
 3011076,2,1036,1171,593,59,"Gerechtigkeitsg. 88, Abt."
 3011076,2,1036,1228,463,55,bei Spezier. Jscher
-3011076,2,956,1281,674,52,"— =v. Mutach Ed. Gem.-Nath,"
+3011076,2,956,1281,674,52,"— -v. Mutach Ed. Gem.-Nath,"
 3011076,2,1035,1331,596,61,"i. Schlößliholligendr.164,"
 3011076,2,1035,1387,596,55,Ablage bei Bäckermeister
 3011076,2,1037,1441,469,52,"Wacker, Marktg. 82"
@@ -9544,7 +9544,7 @@ K. N."
 3011077,2,1185,380,337,53,belngäßchen 58
 3011077,2,1083,435,653,51,"Spitznagel, S. Fr., Shuh"
 3011077,2,1182,483,398,50,"macher, Matte 80"
-3011077,2,1752,443,12,13,=
+3011077,2,1752,443,12,13,-
 3011077,2,1085,533,684,54,"Spöri B., march.-tailleur,"
 3011077,2,1185,586,397,54,Zeughausgasse 13
 3011077,2,1085,632,680,55,"Spörri Wilh., Barbier und"
@@ -9609,7 +9609,7 @@ K. N."
 3011078,1,303,1425,376,51,tomicgäßren 12
 3011078,1,224,1478,668,53,"— Fr., Werkführer b. Hrn."
 3011078,1,303,1530,516,53,"Nueft, ulgenb. 104"
-3011078,1,227,1583,669,57,"— Jb., Bartier, Mezger="
+3011078,1,227,1583,669,57,"— Jb., Bartier, Mezger-"
 3011078,1,302,1632,191,58,gasse S-
 3011078,1,456,1692,56,43,V.
 3011078,1,198,1684,693,57,"Stamm, B., Buchhändler,"
@@ -9701,7 +9701,7 @@ K. N."
 3011079,1,504,1395,384,59,schengraben 171 i
 3011079,1,430,1451,647,56,"— Wwe. u. Sohn, Hutmach.,"
 3011079,1,503,1500,286,57,Kramg. 2231
-3011079,1,429,1555,645,52,"— =Berner J. C., 2. Sekr. d."
+3011079,1,429,1555,645,52,"— -Berner J. C., 2. Sekr. d."
 3011079,1,504,1604,566,51,"Militär-Direkt., Spital"
 3011079,1,505,1653,208,59,gasse 165
 3011079,1,428,1706,651,59,"— Karl St. Eug., Ange-"
@@ -9811,15 +9811,15 @@ K. N."
 3011080,1,291,2446,289,51,hausplay 48
 3011080,1,311,2500,560,50,"Jeandrevin, Ant., Jun-"
 3011080,1,291,2547,242,55,ferng. 174
-3011080,2,1181,321,19,13,=
+3011080,2,1181,321,19,13,-
 3011080,2,917,301,687,56,"v. Steiger v. Erlach, Alb.,"
 3011080,2,1019,351,586,56,"Oberst, burgerl. Feldguts-"
 3011080,2,1027,401,581,58,"verwlt., Christoffelg. 235d"
 3011080,2,949,452,655,63,"— Ferd., Control. d.Baudir."
-3011080,2,948,508,657,54,"— =v. May M. F. N., Obersts"
+3011080,2,948,508,657,54,"— -v. May M. F. N., Obersts"
 3011080,2,1022,559,535,57,"Wittwe, Junkerng. 171"
 3011080,2,950,609,659,59,"— Adelh., Gerechtigkg. 134"
-3011080,2,949,665,660,55,"— =v. Sinner C. L. J., Ober-"
+3011080,2,949,665,660,55,"— -v. Sinner C. L. J., Ober-"
 3011080,2,1023,716,586,57,"bibliothekar, Sulgenb. 64"
 3011080,2,1024,764,582,64,"(Friedheim), Ablage bei"
 3011080,2,1026,822,584,54,Hrn. Ed. v. Jenner auf der
@@ -9854,7 +9854,7 @@ K. N."
 3011080,2,1028,2333,394,61,Zwiebelngäßl. 55
 3011080,2,949,2387,666,54,"— Nikl., Schreinermſt., Mezz-"
 3011080,2,1029,2439,286,59,gergasse 127
-3011080,2,949,2487,668,66,"— E., Dr., gw. Lehrer, Boll="
+3011080,2,949,2487,668,66,"— E., Dr., gw. Lehrer, Boll-"
 3011080,2,1030,2547,204,43,werk 264
 3011081,1,363,342,677,54,"Steiner, Gust., Schuhmacher,"
 3011081,1,464,390,347,57,Meggergasse 73
@@ -9863,7 +9863,7 @@ K. N."
 3011081,1,466,541,328,55,Helligen 155 f
 3011081,1,363,592,672,56,"Steinhauer M., Brodeuse,"
 3011081,1,466,646,256,54,Marktg. 33
-3011081,1,959,697,82,40,Ge=
+3011081,1,959,697,82,40,Ge-
 3011081,1,393,699,537,52,"— Karl, Weinhandlg.,"
 3011081,1,465,747,306,53,redtigfg. 143
 3011081,1,366,798,672,53,"Steinhäuslin, B. A., eidg.
@@ -9871,7 +9871,7 @@ V."
 3011081,1,469,849,571,56,"Oberst, Adj. d. Direkt."
 3011081,1,467,897,579,58,"Mob. Assek., Schauplak-"
 3011081,1,468,948,249,54,gasse 235 a
-3011081,1,595,923,16,13,=
+3011081,1,595,923,16,13,-
 3011081,1,367,1001,673,54,"Steinmann, A., Musiklehrer,"
 3011081,1,469,1048,574,59,Rechnungsführer im Gü-
 3011081,1,469,1105,575,48,"terbahnh, Münsterpl. 275"
@@ -9910,7 +9910,7 @@ V."
 3011081,2,1193,544,365,48,Gered tigkg. 121
 3011081,2,1090,591,671,56,"Sterchi, J. G., Schriftscher,"
 3011081,2,1193,642,334,56,Holligen 105 d
-3011081,2,1118,692,642,55,"— Jb., Lehrer an der Post="
+3011081,2,1118,692,642,55,"— Jb., Lehrer an der Post-"
 3011081,2,1195,746,462,55,"gaßschule, Pong. 23"
 3011081,2,1118,795,640,56,"— J. C., Sefr. d. B. J. B.,"
 3011081,2,1192,844,315,57,Altenberg 157
@@ -9959,7 +9959,7 @@ V."
 3011082,1,255,618,656,49,"— Jak., Hutformenm. u. Hut-"
 3011082,1,334,666,576,48,"ausrüster, im Altenb. 187"
 3011082,1,331,716,261,54,(Landhaus)
-3011082,1,256,766,656,55,"— Chr., Notar, Gerechtig="
+3011082,1,256,766,656,55,"— Chr., Notar, Gerechtig-"
 3011082,1,333,815,315,59,feitsgasse 120
 3011082,1,256,872,654,49,"— Christ., Steinh., Brunn-"
 3011082,1,334,920,203,55,gasse 1 k
@@ -9978,7 +9978,7 @@ V."
 3011082,1,230,1586,682,66,"Stirnemann geb. Salzmann,"
 3011082,1,330,1649,289,46,"Noſtgeberin,"
 3011082,1,332,1695,248,48,feitsg. 103
-3011082,1,694,1649,219,47,Gerechtig=
+3011082,1,694,1649,219,47,Gerechtig-
 3011082,1,256,1750,655,49,"— Mechaniker, Gerechtg. 103"
 3011082,1,230,1794,680,60,"Stocker, Ww., Wirth., Käfich-"
 3011082,1,330,1850,269,54,gäßlein 107
@@ -10110,7 +10110,7 @@ J. A.,"
 3011083,2,1185,1119,311,60,Langgasse 278
 3011083,2,1132,1176,625,50,"-- Johann, Schreinermeister,"
 3011083,2,1187,1221,356,59,Spitalgaffe 169
-3011083,2,1109,1277,649,51,"— Christ., Spez., Gerechtig="
+3011083,2,1109,1277,649,51,"— Christ., Spez., Gerechtig-"
 3011083,2,1187,1322,297,58,keitsgasse 141
 3011083,2,1108,1379,647,50,"— Marie, Damenschneiderin,"
 3011083,2,1187,1427,344,51,Neuengasse 110
@@ -10120,7 +10120,7 @@ J. A.,"
 3011083,2,1109,1630,651,53,"— Christ., Schlosser u. Koch-"
 3011083,2,1188,1682,575,56,"herdfabri.ant, Mattenhof"
 3011083,2,1187,1734,77,40,105
-3011083,2,1108,1781,651,55,"— Friedr., Lehrer d. Neuen="
+3011083,2,1108,1781,651,55,"— Friedr., Lehrer d. Neuen-"
 3011083,2,1191,1832,556,57,"gaßschule, Altenb. 143 a"
 3011083,2,1108,1889,650,50,"— Elisabeth, Theehändlerin,"
 3011083,2,1187,1934,288,60,Meggerg. 81
@@ -10281,17 +10281,17 @@ J. A.,"
 3011085,2,1163,870,572,51,"Bäck Jungi, Gerecht. 126"
 3011085,2,1086,919,645,53,"— geb. Gruner Soph., Sul-"
 3011085,2,1163,973,206,49,geneck 71
-3011085,2,1088,1023,645,52,"— =v. Graffenried, Ingen.,"
+3011085,2,1088,1023,645,52,"— -v. Graffenried, Ingen.,"
 3011085,2,1163,1073,268,53,Kramg. 148
 3011085,2,1086,1122,649,56,"— geb. v. Büren, Cec., Jun-"
 3011085,2,1164,1170,233,56,ferng. 166
-3011085,2,1085,1223,647,56,"— = v. Steiger F. N., Priv.,"
+3011085,2,1085,1223,647,56,"— - v. Steiger F. N., Priv.,"
 3011085,2,1166,1276,568,45,Muristalden 13. Ablage b.
 3011085,2,1167,1327,535,52,"Bäck Rohr, Keßlerg. 238"
-3011085,2,1087,1374,649,59,"— = v. Erlach, Wire. d. Ge-"
+3011085,2,1087,1374,649,59,"— - v. Erlach, Wire. d. Ge-"
 3011085,2,1167,1428,569,53,"meindrath, Gerechtigkeits-"
 3011085,2,1166,1477,183,57,gasse 86
-3011085,2,1064,1529,676,56,"Thuner, Fr. Christ., Brief="
+3011085,2,1064,1529,676,56,"Thuner, Fr. Christ., Brief-"
 3011085,2,1166,1581,508,54,"trägerchef, Neueng. 92"
 3011085,2,1065,1628,674,56,"TiecheCh.Ed., Lehrer §. Lerber-"
 3011085,2,1165,1681,514,53,"schule, Gerberngr. 138"
@@ -10364,12 +10364,12 @@ J. A.,"
 3011086,2,1069,591,218,56,gasse 148
 3011086,2,1104,650,171,51,"Gigon,"
 3011086,2,995,666,26,19,(a)
-3011086,2,1067,670,22,12,=
+3011086,2,1067,670,22,12,-
 3011086,2,1340,650,315,51,Hühneraugen-
 3011086,2,1071,701,587,53,"overateurin, Spitalg. 148"
 3011086,2,965,754,691,51,"Tribelhorn, N., Lederhändl.,"
 3011086,2,1071,800,223,58,Postg. 32
-3011086,2,993,856,666,53,"— Alfr, Buchhalter d. Spar="
+3011086,2,993,856,666,53,"— Alfr, Buchhalter d. Spar-"
 3011086,2,1071,906,588,60,"u. Leihkassa, Altenb. 165"
 3011086,2,963,963,696,55,"Tribolet, Wwe. d. Prof., Bun-"
 3011086,2,1067,1011,328,58,desgasse 236 e
@@ -10381,7 +10381,7 @@ J. A.,"
 3011086,2,1070,1273,273,60,"Kramg, 15i"
 3011086,2,993,1328,492,57,"— W. Fr., Negot.,"
 3011086,2,1071,1382,215,55,gasse 155
-3011086,2,1515,1328,148,47,Seram=
+3011086,2,1515,1328,148,47,Seram-
 3011086,2,969,1428,694,64,"Tritten, Nos. Henr., Cantine-"
 3011086,2,1070,1490,533,52,wirthin (alte Caserne)
 3011086,2,993,1542,673,53,"— Ernst, Angestellter der"
@@ -10395,7 +10395,7 @@ J. A.,"
 3011086,2,1077,1956,587,63,"Chirurg, Arbg. 67 u. 72"
 3011086,2,971,2014,689,55,"Tschabold, N., Ängestellter,"
 3011086,2,1075,2071,228,38,Linde 156
-3011086,2,993,2120,667,53,"— =Ritter, Malzzuckerfabrik.,"
+3011086,2,993,2120,667,53,"— -Ritter, Malzzuckerfabrik.,"
 3011086,2,1074,2174,224,44,Lorr. 146
 3011086,2,993,2224,671,57,"— J., Dienstmann, Brng. 7"
 3011086,2,994,2274,668,56,"— C. A., Schuster, Neuen-"
@@ -10436,11 +10436,11 @@ J. A.,"
 3011087,1,419,1779,574,50,"Blum Javal, Spital-"
 3011087,1,420,1831,303,50,gasse 146 147
 3011087,1,341,1728,207,49,"— Chr.,"
-3011087,1,569,1801,14,12,=
+3011087,1,569,1801,14,12,-
 3011087,1,315,1884,678,51,"v. Tscharner geb. v. Erlach,"
 3011087,1,419,1933,574,49,"2. Ch. E., Wittwe, Spi-"
 3011087,1,420,1981,269,52,talgaffe 125
-3011087,1,340,2033,645,58,"— =v. Wurstemberger, R. A.,"
+3011087,1,340,2033,645,58,"— -v. Wurstemberger, R. A.,"
 3011087,1,419,2079,261,61,Kramg. 177
 3011087,1,339,2130,653,63,"— -Fellenberg Elise, Jkg. 185"
 3011087,1,340,2185,650,56,"— geb.v.Wattenwyl, Wittwe,"
@@ -10486,7 +10486,7 @@ J. A.,"
 3011087,2,1045,2078,676,51,"Ubert, N., Weinhdlr., Juden-"
 3011087,2,1148,2129,569,55,"gasse 118, Bür. Kßlrg. 239"
 3011087,2,1044,2179,672,55,"Ulli, Gebr., Leinwandhandlg.,"
-3011087,2,1147,2229,568,56,Kramg. 174 u. Gerech=
+3011087,2,1147,2229,568,56,Kramg. 174 u. Gerech-
 3011087,2,1145,2280,305,58,tigkeitsg. 128
 3011087,2,1044,2329,676,63,"Uhlmann, Bez.-Landj., Läng-"
 3011087,2,1146,2386,248,51,gasse 209 g
@@ -10568,7 +10568,7 @@ J. A.,"
 3011088,2,1080,1792,214,51,ziele 53 i
 3011088,2,1006,1846,665,51,"— Chr. A. P., Handelsm.,"
 3011088,2,1083,1893,331,60,Bundesg. 224
-3011088,2,1005,1951,390,54,— = Spiegelberg
+3011088,2,1005,1951,390,54,— - Spiegelberg
 3011088,2,1482,1945,171,47,W. A.
 3011088,2,1086,1996,587,63,"Zuckerbäcker, Bahnhofpl."
 3011088,2,1083,2053,466,56,u. Vaupenstraße 171
@@ -10591,7 +10591,7 @@ J. A.,"
 3011089,1,485,685,342,53,Casinopl. 131 a
 3011089,1,403,741,653,50,"— Ww., Gärtn., Herrg. 329b"
 3011089,1,403,786,655,51,"— M., Klaviermach., Pelikan"
-3011089,1,485,829,572,71,"Rud., Schuhm., Brunn="
+3011089,1,485,829,572,71,"Rud., Schuhm., Brunn-"
 3011089,1,482,889,184,56,gaffe 29
 3011089,1,402,937,654,59,"— Jos., Schneider, Korn-"
 3011089,1,479,991,279,53,hausplay 47
@@ -10667,9 +10667,9 @@ J. A.,"
 3011089,2,1132,2469,643,56,"— A., Buchbinder, Grchtg. 80"
 3011090,1,208,306,689,60,"Wagner, Friedr., Agent der"
 3011090,1,314,365,523,49,"Générale, Marktg. 78"
-3011090,1,239,413,659,57,"— =Zahnd, Modenwrnhdlg.,"
+3011090,1,239,413,659,57,"— -Zahnd, Modenwrnhdlg.,"
 3011090,1,310,465,276,61,seramg. 182
-3011090,1,244,514,658,63,"(a)) = Schmid, Wittwe, Ge-"
+3011090,1,244,514,658,63,"(a)) - Schmid, Wittwe, Ge-"
 3011090,1,311,570,286,57,rechtigkg. 91
 3011090,1,240,624,662,56,"— gb. Neukomm, Ww., Tuch-"
 3011090,1,311,670,434,62,"Scheerer, Matte 111"
@@ -10783,8 +10783,8 @@ J. A.,"
 3011091,1,428,1555,640,57,"— Jenni, Rud., Cassier der"
 3011091,1,508,1611,560,49,Spar: u. Leihkasse. Jun-
 3011091,1,503,1655,291,58,ferngasse 180
-3011091,1,503,1582,19,12,=
-3011091,1,428,1707,639,54,"— =Bichsel, Priv., Junkern-"
+3011091,1,503,1582,19,12,-
+3011091,1,428,1707,639,54,"— -Bichsel, Priv., Junkern-"
 3011091,1,501,1757,249,54,gasse 146 b
 3011091,1,428,1811,640,53,"— Chr., Schneider, Zeug-"
 3011091,1,507,1856,225,59,hausg. 12
@@ -10827,10 +10827,10 @@ J. A.,"
 3011091,2,1220,1450,560,55,Schoßhaldedr. 39. Ablage
 3011091,2,1219,1500,546,53,"bei Bäck Jungi, Gerech"
 3011091,2,1220,1551,361,57,tigkeitsgasse 126
-3011091,2,1145,1602,632,53,"— = v. Werdt, F. G. F., Jun-"
+3011091,2,1145,1602,632,53,"— - v. Werdt, F. G. F., Jun-"
 3011091,2,1219,1652,560,56,ferngasse 167 u. Marziele-
 3011091,2,1222,1702,461,54,drittel 47 (Morillon)
-3011091,2,1144,1750,635,58,"— v. Gingins, B., Ban="
+3011091,2,1144,1750,635,58,"— v. Gingins, B., Ban-"
 3011091,2,1219,1794,484,69,"quier, Brückfeld 229e"
 3011091,2,1218,1855,562,52,"- v. - Medveczky, Moriz,"
 3011091,2,1221,1904,521,51,Schoß. 39 (Murifeld)
@@ -10849,7 +10849,7 @@ J. A.,"
 3011092,1,281,381,589,52,"Rud. Em. Ludw., Groß-"
 3011092,1,278,432,591,63,"rath, Herrengasse 312 und"
 3011092,1,281,481,257,64,Kirchg. 260
-3011092,1,201,539,665,56,"— =Fischer, G. R. Friedr. (v."
+3011092,1,201,539,665,56,"— -Fischer, G. R. Friedr. (v."
 3011092,1,276,591,592,58,"Montbenay), zw.d.Th.181"
 3011092,1,203,648,665,52,"— -v. Linden, Hans, Spital-"
 3011092,1,280,697,258,54,gasse 124 a
@@ -10858,7 +10858,7 @@ J. A.,"
 3011092,1,202,852,663,62,"— v. May, Marktg. 40, Abl."
 3011092,1,284,905,586,54,"bei Schorrer u. Comp.,"
 3011092,1,281,957,316,53,Bärenpl. 242
-3011092,1,276,1035,22,14,=
+3011092,1,276,1035,22,14,-
 3011092,1,201,1016,669,51,"— Stettler, gew. Hauptm.,"
 3011092,1,281,1064,586,57,Marktg. 42. Ablage im
 3011092,1,282,1117,332,50,Laden daselbst
@@ -10872,10 +10872,10 @@ J. A.,"
 3011092,1,201,1483,590,58,"— Gerard, Längg. 229 1"
 3011092,1,174,1539,699,54,"Weber geb. Baldi, Marg., Krä-"
 3011092,1,280,1589,519,58,"merin, Neuengasse 104"
-3011092,1,201,1639,670,62,"— =Zaugg, Turbenhändler,"
+3011092,1,201,1639,670,62,"— -Zaugg, Turbenhändler,"
 3011092,1,279,1695,588,58,"Marziele 2th, Abl. Dienſt-"
 3011092,1,282,1752,320,40,männerbüreau
-3011092,1,279,1826,19,12,=
+3011092,1,279,1826,19,12,-
 3011092,1,200,1800,665,56,"— Vivis J., Quincaillhdlg.,"
 3011092,1,278,1852,593,60,Megg. 94 u. Kramg. 154
 3011092,1,201,1911,131,44,"— S.
@@ -10985,7 +10985,7 @@ H."
 3011093,1,450,2114,640,58,"— Jb., Weinhänkt. Aar-"
 3011093,1,412,2173,354,46,Timbergergasse
 3011093,1,885,2298,29,16,""""
-3011093,1,452,2218,640,53,"— Jos., Pferdehdz. Schau="
+3011093,1,452,2218,640,53,"— Jos., Pferdehdz. Schau-"
 3011093,1,416,2270,537,44,rjüśplaygaſſe:2216
 3011093,1,418,2317,651,54,"Weiler, saat, Item: 172"
 3011093,1,403,2367,688,56,"- Sam Negt., funtg. 148"
@@ -10997,13 +10997,13 @@ H."
 3011093,2,1143,364,475,51,garbergergessen.d
 3011093,2,1124,416,687,50,"dr-chippGvmmis,arber-"
 3011093,2,1246,468,433,50,gergasse 62S.(brin
-3011093,2,1125,513,686,55,...adel&m;H=Met=
+3011093,2,1125,513,686,55,...adel&m;H-Met-
 3011093,2,1125,567,418,46,"181.egaffe, (129"
 3011093,2,1123,622,312,58,-Wingardt &
 3011093,2,1244,673,312,53,miſe Neueng!
 3011093,2,1258,718,57,31,re
-3011093,2,1665,628,143,56,ſteom=
-3011093,2,1620,728,186,73,¡? Boll=
+3011093,2,1665,628,143,56,ſteom-
+3011093,2,1620,728,186,73,¡? Boll-
 3011093,2,1497,799,9,14,1
 3011093,2,1122,819,61,37,.18
 3011093,2,1228,833,130,32,10+ 0
@@ -11020,7 +11020,7 @@ H."
 3011093,2,1122,1008,503,53,"mi spuleafé Bär,"
 3011093,2,1244,1053,436,57,plaz g g h h 30 m dng
 3011093,2,1208,1032,20,22,3
-3011093,2,1122,1106,683,48,"== -Martin, Martty. 88 u. 89"
+3011093,2,1122,1106,683,48,"-- -Martin, Martty. 88 u. 89"
 3011093,2,1168,1148,640,62,"— Wies, Wirth & Bären,"
 3011093,2,1136,1204,541,54,"iroSchauplang. -200 d,"
 3011093,2,1124,1258,249,48,18+ Gebr.
@@ -11084,7 +11084,7 @@ H."
 3011094,1,277,1792,276,55,genbach 105
 3011094,1,196,1842,672,61,"— Joh., Telegrah., Neuen-"
 3011094,1,278,1894,218,57,gasse 122
-3011094,1,197,1944,671,62,"— G."", Schuhm., Gerber="
+3011094,1,197,1944,671,62,"— G."", Schuhm., Gerber-"
 3011094,1,277,2001,260,53,graben 142
 3011094,1,197,2057,673,54,"— Wwe., Dachdeck., Lgg. 276"
 3011094,1,198,2106,673,56,"— Bertha, Telegr.-Gehülfin,"
@@ -11128,7 +11128,7 @@ H."
 3011094,2,921,1689,695,59,"v. Werdt-v. Wattenwyl, Arm.,"
 3011094,2,1027,1747,592,51,"Polizei-Inspektor, Spital-"
 3011094,2,1027,1794,221,58,gasse 126
-3011094,2,950,1865,88,25,— =
+3011094,2,950,1865,88,25,— -
 3011094,2,1050,1847,568,63,"Bruiningk, Alex., Rab-"
 3011094,2,1029,1897,269,57,benthal 228
 3011094,2,947,1958,674,51,"— geb. v. Steiger, Spital-"
@@ -11160,7 +11160,7 @@ H."
 3011095,1,502,926,208,53,gaſſ 19
 3011095,1,400,976,678,58,"Wettenschwyler, L. P., Gießer,"
 3011095,1,504,1035,330,36,Muesmatt 419
-3011095,1,399,1084,685,46,"Wetli M. L., Schreiner u.Tape="
+3011095,1,399,1084,685,46,"Wetli M. L., Schreiner u.Tape-"
 3011095,1,498,1132,582,54,"zierer, Matte 17, 18 u. 20"
 3011095,1,501,1180,582,60,(Eing. 3. Möbelmagazin
 3011095,1,504,1237,489,51,auf der Nydecktreppe)
@@ -11173,7 +11173,7 @@ H."
 3011095,1,499,1597,513,51,Anatomiegäßchen 10 b
 3011095,1,424,1645,641,54,"— Wwe., J. C. Ch., Gerech"
 3011095,1,500,1696,312,54,tigkeitsg. 108
-3011095,1,1066,1672,14,11,=
+3011095,1,1066,1672,14,11,-
 3011095,1,399,1749,684,51,"Weyrauch S., Krämer, Matte 7"
 3011095,1,398,1801,682,52,"Wicki, Jos., Lehrer, Alten-"
 3011095,1,501,1845,208,61,berg 159'
@@ -11218,11 +11218,11 @@ H."
 3011095,2,1157,1647,630,51,"— Frd. C., Sattler, Brg. 8"
 3011095,2,1133,1695,678,56,"Wieland Joh., Sattlermeiſter,"
 3011095,2,1233,1746,267,55,Marziele 72
-3011095,2,1234,1822,19,14,=
+3011095,2,1234,1822,19,14,-
 3011095,2,1158,1796,652,56,"— Kraft, Gust.. Wirth zum"
 3011095,2,1234,1854,578,50,"Bernerhof, Bundesg. 230"
 3011095,2,1133,1906,681,50,"Wild, Dr. Med., Kramg. 186"
-3011095,2,1158,1955,650,50,"— =v. May B. L. G., Privat.,"
+3011095,2,1158,1955,650,50,"— -v. May B. L. G., Privat.,"
 3011095,2,1233,2005,302,53,Monbijou 94
 3011095,2,1159,2055,653,57,"— Wilh., Prediger, Lorr. 27a"
 3011095,2,1130,2106,678,58,"Wildbolz, L. G., Büreau-"
@@ -11383,7 +11383,7 @@ H."
 3011097,2,1211,1104,287,54,Brunng. 1 k
 3011097,2,1135,1158,663,52,"— Anna, Stepperin u. Corſet-"
 3011097,2,1212,1206,458,60,"mach., Brunng. 1 k"
-3011097,2,1113,1261,686,46,"Würthner Anna, Modewaaren="
+3011097,2,1113,1261,686,46,"Würthner Anna, Modewaaren-"
 3011097,2,1214,1313,502,53,"handlg., Spitalg. 156"
 3011097,2,1110,1367,688,51,"Würz, Paul, Arhitekt, Läng-"
 3011097,2,1216,1417,248,49,gaſſe 208 s
@@ -11431,13 +11431,13 @@ H."
 3011098,1,233,1231,667,61,"— geb.v.Steiger B., Wittwe"
 3011098,1,309,1285,590,57,"d. Weinnegot., Gerbern-"
 3011098,1,314,1342,226,38,laube 145
-3011098,1,233,1393,667,50,"— =v. Tavel, A. Fr. N., Kram-"
+3011098,1,233,1393,667,50,"— -v. Tavel, A. Fr. N., Kram-"
 3011098,1,315,1441,221,57,gasse 173
 3011098,1,233,1492,668,63,"— Steiger Rud., gw. Stadt-"
 3011098,1,313,1550,588,53,"lehenskommissär, Krg. 172"
 3011098,1,234,1602,665,52,"— geb. v. Steiger, Marie,"
 3011098,1,310,1651,342,58,Framgaffe 172
-3011098,1,234,1705,660,54,"— =v. Bach H. L., Schoßh. 64."
+3011098,1,234,1705,660,54,"— -v. Bach H. L., Schoßh. 64."
 3011098,1,308,1758,594,55,"Ablage b. Bäck Spalinger,"
 3011098,1,312,1807,375,60,Gerechtigkg. 133
 3011098,1,233,1862,666,56,"— Franz, Commis d. Han-"
@@ -11475,7 +11475,7 @@ H."
 3011098,2,1061,1078,501,49,Marktg. 61 LES 27108
 3011098,2,1454,1088,15,27,១
 3011098,2,1054,1128,596,50,"Hemp any, ham-"
-3011098,2,969,1181,651,50,=nuyaſpor¥\rstignut .deg-
+3011098,2,969,1181,651,50,-nuyaſpor¥\rstignut .deg-
 3011098,2,955,1232,698,52,"Wymann Chr., Then My117"
 3011098,2,1055,1283,595,57,"-Mulkäpierhölg.,"
 3011098,2,981,1390,194,49,"— Jb,"
@@ -11488,7 +11488,7 @@ H."
 3011098,2,981,1598,668,54,"— Mar: gldim, moist,"
 3011098,2,1061,1652,500,51,Marbenpitoa 16.8
 3011098,2,955,1707,696,53,"Wyniger J. Schretonst.,"
-3011098,2,1061,1754,503,55,Brunngi krigna=
+3011098,2,1061,1754,503,55,Brunngi krigna-
 3011098,2,955,1809,695,58,"Wynistorf Johlo RegsMath,"
 3011098,2,1059,1858,558,57,Militärdiraktig Man tas
 3011098,2,1059,1912,592,58,33 e (Liebeggarths.)
@@ -11768,7 +11768,7 @@ H."
 3011101,2,1094,2258,620,61,"— Ros., Privat., Postg. 32"
 3011101,2,1093,2311,644,60,"— Fr., Kaminfeger, Gerech"
 3011101,2,1171,2364,282,58,tigkeitsg. 68
-3011101,2,1093,2415,658,58,"— Frau M., Modist. u. Stroh="
+3011101,2,1093,2415,658,58,"— Frau M., Modist. u. Stroh-"
 3011101,2,1171,2466,553,59,"hutausrüsterin, Marz. 9"
 3011102,1,223,302,694,63,"Zingg N., Speisewirth, Käs-"
 3011102,1,325,353,593,61,"u. Samenhandlg., Korn-"
@@ -11794,7 +11794,7 @@ H."
 3011102,1,249,1405,666,58,"— Gottl., Angestellter, des"
 3011102,1,329,1463,338,42,Steuerbüreaus
 3011102,1,328,1509,374,59,tigkeitsgasse 141
-3011102,1,750,1459,166,48,Gerech=
+3011102,1,750,1459,166,48,Gerech-
 3011102,1,223,1568,692,54,"Zuber Fd., Amtsblattverwalt.,"
 3011102,1,326,1617,591,53,Redaktord. Großrathsver-
 3011102,1,326,1667,487,62,"handl., seßlerg. 240"
@@ -11842,7 +11842,7 @@ H."
 3011102,2,1072,1505,584,59,"Magdal., Mitchhändier,"
 3011102,2,1067,1556,265,58,Längg. 202
 3011102,2,987,1609,674,63,"— Chr., Käsesatzer, Lorr. 13"
-3011102,2,965,1669,698,52,"Zurfinden, Telegraphistenge="
+3011102,2,965,1669,698,52,"Zurfinden, Telegraphistenge-"
 3011102,2,1069,1717,421,59,"hülfe, Marktg. 36"
 3011102,2,989,1770,667,53,"— J. G., Sous-Chef im"
 3011102,2,1073,1825,588,51,"Güterbahnh., Sulgb.105d"
@@ -11901,7 +11901,7 @@ H."
 3011103,2,1595,910,149,52,Schiff-
 3011103,2,1063,1012,683,57,"Zweilt, A. A., Steindrucker,"
 3011103,2,1170,1063,366,54,Gerechtigkg. 141
-3011103,2,1090,1108,660,62,"— §. Steindrucker, ©e="
+3011103,2,1090,1108,660,62,"— §. Steindrucker, ©e-"
 3011103,2,1167,1169,310,48,rechtigkg. 141
 3011103,2,1060,1215,663,61,"Zwicky, Lehrer, Gerechtg. 125"
 3011103,2,1064,1272,682,54,"Zwygart, Frau, Schröpferin,"
